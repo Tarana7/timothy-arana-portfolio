@@ -11,6 +11,9 @@ project:
 
 website:
   title: "Timothy Arana | Portfolio"
+  site-url: https://timothy-arana-portfolio.netlify.app
+  google-analytics: "G-80S2DQMXBT"
+  
   navbar:
     background: "#142D4E"
     foreground: white
