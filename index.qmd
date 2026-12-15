@@ -1,0 +1,74 @@
+---
+title: "Timothy Arana"
+subtitle: "Digital Marketing | Marketing Analytics | Data-Driven Strategy"
+format:
+  html:
+    toc: false
+---
+
+![Timothy Arana](images/profile.png){width="250px" fig-align="center"}
+
+# Welcome to My Portfolio
+
+I'm Timothy Arana, a graduate student pursuing a Master of Science in Digital Marketing at Cal Poly Pomona.
+
+My interests lie at the intersection of marketing strategy, technology, and data analytics. I enjoy using data and consumer insights to support business decisions, improve marketing performance, and enhance customer experiences.
+
+This portfolio showcases my academic projects, technical capabilities, and professional development.
+
+## About Me
+
+Through my graduate studies, I have developed experience in digital marketing strategy, statistical modeling, consumer behavior, e-commerce, and data visualization.
+
+I am particularly interested in combining analytical thinking with creative marketing strategies to solve real-world business challenges.
+
+## Education
+
+**California State Polytechnic University, Pomona**
+
+Master of Science in Digital Marketing (MSDM)
+
+## Technical Skills
+
+| Area | Tools and Skills |
+|---|---|
+| Marketing Analytics | Google Analytics 4, BigQuery, SQL |
+| Statistical Analysis | R, RStudio, SPSS, Excel |
+| Statistical Modeling | Regression, CFA, SEM |
+| Data Visualization | Tableau, Looker Studio |
+| Digital Marketing | Google Ads, SEO, Marketing Strategy |
+| E-Commerce | Shopify, Google Merchant Center |
+| Web Development | Quarto, HTML, CSS |
+| Collaboration | GitHub, Microsoft Teams |
+
+## Featured Experience
+
+### MSDM Culminating Experience Project
+
+My graduate culminating experience involved analyzing enterprise CRM adoption and developing data-driven recommendations.
+
+My analytical focus included user segmentation, engagement patterns, and targeted strategies to support meaningful technology adoption.
+
+### Marketing Research and Analytics
+
+My academic projects include consumer research, hypothesis testing, multiple regression, confirmatory factor analysis, and structural equation modeling.
+
+These projects demonstrate my ability to translate statistical findings into actionable business insights.
+
+## Career Aspirations
+
+I am pursuing opportunities in marketing analytics, digital marketing strategy, business intelligence, and marketing technology.
+
+My goal is to help organizations make informed decisions by combining data analysis, consumer insights, and strategic thinking.
+
+## Explore My Portfolio
+
+- [Digital Marketing](digital-marketing.qmd)
+- [Marketing Analytics](marketing-analytics.qmd)
+- [Resume](resume.qmd)
+- [Featured Analysis](presentation.qmd)
+- [Website Traffic Analytics](website-analytics.qmd)
+
+## Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/tim-arana-376484263/) | [GitHub](https://github.com/tarana7)

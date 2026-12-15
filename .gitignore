@@ -1,0 +1,15 @@
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+.quarto/
+*.Rproj
+data/
+docs/
+projects/
+dashboard.qmd
+listings.qmd
+styling.qmd
+M10-Website-Practice.qmd
+M11-Website-Practice.qmd
+images/profile-original-crop.png
