@@ -4,21 +4,196 @@
     "href": "website-analytics.html",
     "title": "Website Traffic Analytics",
     "section": "",
-    "text": "Content coming soon."
+    "text": "This professional portfolio serves as a live digital marketing and website analytics project.\nThe objective is to evaluate website traffic, visitor engagement, acquisition channels, and organic search visibility using an integrated analytics framework."
+  },
+  {
+    "objectID": "website-analytics.html#project-overview",
+    "href": "website-analytics.html#project-overview",
+    "title": "Website Traffic Analytics",
+    "section": "",
+    "text": "This professional portfolio serves as a live digital marketing and website analytics project.\nThe objective is to evaluate website traffic, visitor engagement, acquisition channels, and organic search visibility using an integrated analytics framework."
+  },
+  {
+    "objectID": "website-analytics.html#measurement-objectives",
+    "href": "website-analytics.html#measurement-objectives",
+    "title": "Website Traffic Analytics",
+    "section": "Measurement Objectives",
+    "text": "Measurement Objectives\n\nMonitor website traffic and audience acquisition.\nIdentify frequently visited portfolio pages.\nEvaluate visitor engagement and navigation behavior.\nMonitor organic search visibility.\nDevelop actionable website optimization recommendations."
+  },
+  {
+    "objectID": "website-analytics.html#analytics-infrastructure",
+    "href": "website-analytics.html#analytics-infrastructure",
+    "title": "Website Traffic Analytics",
+    "section": "Analytics Infrastructure",
+    "text": "Analytics Infrastructure\n\n\n\nPlatform\nPurpose\n\n\n\n\nQuarto\nWebsite development\n\n\nGitHub\nVersion control\n\n\nNetlify\nWebsite hosting and deployment\n\n\nGoogle Analytics 4\nWebsite traffic and engagement\n\n\nGoogle Search Console\nOrganic search performance\n\n\nGoogle BigQuery\nEvent-level data analysis\n\n\nLooker Studio\nInteractive dashboard and reporting"
+  },
+  {
+    "objectID": "website-analytics.html#key-performance-indicators",
+    "href": "website-analytics.html#key-performance-indicators",
+    "title": "Website Traffic Analytics",
+    "section": "Key Performance Indicators",
+    "text": "Key Performance Indicators\n\n\n\nKPI\nMeasurement Objective\n\n\n\n\nActive Users\nMeasure audience reach\n\n\nSessions\nMonitor website visits\n\n\nPage Views\nIdentify popular content\n\n\nEngagement Rate\nEvaluate visitor interaction\n\n\nAverage Engagement Time\nMeasure content engagement\n\n\nTraffic Acquisition\nIdentify visitor sources\n\n\nKey Events\nMeasure meaningful visitor actions\n\n\nSearch Impressions\nEvaluate organic search visibility\n\n\nOrganic Clicks\nMeasure traffic from Google Search"
+  },
+  {
+    "objectID": "website-analytics.html#interactive-analytics-dashboard",
+    "href": "website-analytics.html#interactive-analytics-dashboard",
+    "title": "Website Traffic Analytics",
+    "section": "Interactive Analytics Dashboard",
+    "text": "Interactive Analytics Dashboard\nAn interactive dashboard is being developed using Looker Studio and Google Analytics 4 to visualize website traffic, audience acquisition, and engagement."
+  },
+  {
+    "objectID": "website-analytics.html#preliminary-website-performance",
+    "href": "website-analytics.html#preliminary-website-performance",
+    "title": "Website Traffic Analytics",
+    "section": "Preliminary Website Performance",
+    "text": "Preliminary Website Performance\nInitial reporting period: December 14, 2026\n\n\n\nMetric\nInitial Result\n\n\n\n\nActive Users\n4\n\n\nPage Views\n12\n\n\nTotal Events\n33\n\n\nSessions\n4\n\n\nKey Events\n0\n\n\nViews per Active User\n3.0\n\n\n\n\nPage Performance\n\n\n\nPortfolio Page\nViews\n\n\n\n\nHome\n6\n\n\nResume\n2\n\n\nDigital Marketing\n1\n\n\nMarketing Analytics\n1\n\n\nFeatured Analysis\n1\n\n\nWebsite Traffic Analytics\n1\n\n\n\n\n\nTraffic Acquisition\nAll four recorded sessions were classified as direct traffic.\nAll recorded active users were located in the United States.\n\n\nPreliminary Insights\n\nThe homepage accounted for 50% of recorded page views.\nAll six portfolio pages received at least one view.\nDirect traffic was the only recorded acquisition channel.\nInitial activity includes website testing and should not be interpreted as independent audience demand."
+  },
+  {
+    "objectID": "website-analytics.html#bigquery-integration",
+    "href": "website-analytics.html#bigquery-integration",
+    "title": "Website Traffic Analytics",
+    "section": "BigQuery Integration",
+    "text": "BigQuery Integration\nGoogle Analytics 4 was connected to Google BigQuery to enable event-level data analysis using SQL.\nThe first daily event export was successfully received on December 15, 2026.\n\nAnalytical Objectives\n\nAnalyze event frequency.\nExamine page-level engagement.\nEvaluate traffic acquisition.\nExplore visitor navigation patterns."
+  },
+  {
+    "objectID": "website-analytics.html#search-engine-optimization",
+    "href": "website-analytics.html#search-engine-optimization",
+    "title": "Website Traffic Analytics",
+    "section": "Search Engine Optimization",
+    "text": "Search Engine Optimization\nGoogle Search Console was implemented to monitor organic search visibility and website indexing.\n\n\n\nImplementation\nStatus\n\n\n\n\nWebsite Ownership Verification\nComplete\n\n\nGA4 Integration\nComplete\n\n\nXML Sitemap Submission\nSuccessful\n\n\nDiscovered Pages\n6\n\n\nGoogle Search Indexing\nPending\n\n\n\nSearch performance will be evaluated as indexing progresses and organic search data becomes available."
+  },
+  {
+    "objectID": "website-analytics.html#optimization-recommendations",
+    "href": "website-analytics.html#optimization-recommendations",
+    "title": "Website Traffic Analytics",
+    "section": "Optimization Recommendations",
+    "text": "Optimization Recommendations\n\nImprove page titles and descriptions.\nPublish relevant, original portfolio content.\nStrengthen internal navigation and linking.\nMonitor engagement across featured projects.\nEvaluate traffic acquisition over time.\nShare the portfolio through relevant professional channels."
+  },
+  {
+    "objectID": "website-analytics.html#limitations",
+    "href": "website-analytics.html#limitations",
+    "title": "Website Traffic Analytics",
+    "section": "Limitations",
+    "text": "Limitations\nThe website was launched on December 14, 2026, resulting in a limited initial data collection period.\nPreliminary results include implementation testing and are not representative of long-term website performance.\nAdditional data collection is necessary before drawing meaningful conclusions about audience behavior, organic search performance, or conversion effectiveness."
+  },
+  {
+    "objectID": "website-analytics.html#conclusion",
+    "href": "website-analytics.html#conclusion",
+    "title": "Website Traffic Analytics",
+    "section": "Conclusion",
+    "text": "Conclusion\nThis project demonstrates the implementation of an integrated digital marketing measurement framework, combining website development, search engine optimization, web analytics, cloud-based data analysis, and business intelligence reporting."
   },
   {
     "objectID": "resume.html",
     "href": "resume.html",
     "title": "Resume",
     "section": "",
-    "text": "Content coming soon."
+    "text": "Digital Marketing & Marketing Analytics Graduate Student\nSouthern California\nEmail | LinkedIn | GitHub"
+  },
+  {
+    "objectID": "resume.html#timothy-arana",
+    "href": "resume.html#timothy-arana",
+    "title": "Resume",
+    "section": "",
+    "text": "Digital Marketing & Marketing Analytics Graduate Student\nSouthern California\nEmail | LinkedIn | GitHub"
+  },
+  {
+    "objectID": "resume.html#professional-summary",
+    "href": "resume.html#professional-summary",
+    "title": "Resume",
+    "section": "Professional Summary",
+    "text": "Professional Summary\nMaster of Science in Digital Marketing candidate at Cal Poly Pomona with applied experience in digital marketing strategy, search engine optimization, e-commerce, marketing research, and data analytics.\nExperienced in graduate consulting projects involving customer experience, CRM adoption, statistical modeling, and marketing performance measurement.\nCombines a background in sociology, customer service, operations, and information technology with analytical and strategic marketing capabilities.\nSeeking opportunities in digital marketing, SEO, marketing analytics, and marketing technology."
+  },
+  {
+    "objectID": "resume.html#education",
+    "href": "resume.html#education",
+    "title": "Resume",
+    "section": "Education",
+    "text": "Education\n\nCalifornia State Polytechnic University, Pomona\nMaster of Science in Digital Marketing (MSDM)\nExpected Graduation: May 2027\nAreas of study:\n\nDigital marketing strategy\nMarketing research and consumer behavior\nMarketing analytics and statistical modeling\nE-commerce and omnichannel marketing\nBusiness intelligence and data visualization\n\n\n\nCalifornia State Polytechnic University, Pomona\nBachelor of Arts in Sociology\nGraduated: May 2022"
+  },
+  {
+    "objectID": "resume.html#graduate-consulting-and-research-experience",
+    "href": "resume.html#graduate-consulting-and-research-experience",
+    "title": "Resume",
+    "section": "Graduate Consulting and Research Experience",
+    "text": "Graduate Consulting and Research Experience\n\nSalesforce Adoption and User Segmentation\nMSDM Culminating Experience Project | 2026–Present\n\nLead the user segmentation component of a collaborative enterprise CRM adoption project.\nExamine behavioral engagement patterns and meaningful Salesforce usage.\nDevelop analytical approaches for user segmentation and targeted adoption recommendations.\n\n\n\nCPP Farm Store\nOmnichannel Marketing Consulting Project | 2026\n\nCollaborated on the development of a Shopify storefront prototype and omnichannel marketing strategy.\nContributed to customer journey mapping, digital merchandising, and campaign planning.\nSupported Google Merchant Center integration and marketing performance measurement.\n\n\n\nWellness Ranch\nDigital Marketing Consulting Project | 2026\n\nCollaborated on competitive research, audience segmentation, and brand positioning.\nContributed to SEO analysis and website optimization recommendations.\nDeveloped marketing recommendations involving email, influencer, and content marketing as part of a team.\n\n\n\nCredit Union Marketing Research\nIndividual Graduate Research Project | 2026\n\nPrepared and analyzed survey data using R and SPSS data files.\nConducted reliability analysis, confirmatory factor analysis, and structural equation modeling.\nInterpreted statistical relationships and developed business recommendations.\n\nDigital Marketing Projects\nMarketing Analytics Projects"
+  },
+  {
+    "objectID": "resume.html#professional-experience",
+    "href": "resume.html#professional-experience",
+    "title": "Resume",
+    "section": "Professional Experience",
+    "text": "Professional Experience\n\nIn-Home Supported Services (IHSS)\nProvider | Part-Time\nLos Angeles, CA | April 2024–Present\n\nProvide personalized in-home assistance and support.\nDemonstrate reliability, communication, time management, and attention to individual needs.\n\n\n\nKona Cleaners\nCounter Worker\nPlacentia, CA | June 2021–September 2022\n\nManaged customer transactions, order processing, and point-of-sale operations.\nResolved customer inquiries and supported a positive customer experience.\nMaintained accurate order records and organized daily operations.\n\n\n\nRoyal Vista Golf Club\nCart Attendant\nRowland Heights, CA | May 2020–December 2020\n\nSupported customer service and daily golf course operations.\nCoordinated equipment readiness and efficient service during peak periods.\n\n\n\nRaging Waters\nWarehouse Team Member\nSan Dimas, CA | May 2017–September 2019\n\nSupported inventory management, shipment processing, and warehouse operations.\nAssisted with inventory counts, order accuracy, and operational organization."
+  },
+  {
+    "objectID": "resume.html#technical-skills",
+    "href": "resume.html#technical-skills",
+    "title": "Resume",
+    "section": "Technical Skills",
+    "text": "Technical Skills\n\n\n\nCategory\nTools and Skills\n\n\n\n\nDigital Marketing\nGoogle Ads, Semrush, SEO, Inbound Marketing\n\n\nMarketing Analytics\nGoogle Analytics 4, Google Search Console\n\n\nData Management\nSQL, Google BigQuery\n\n\nStatistical Analysis\nR, RStudio, SPSS, Excel\n\n\nStatistical Modeling\nRegression, CFA, SEM\n\n\nData Visualization\nTableau, Looker Studio\n\n\nE-Commerce\nShopify, Google Merchant Center\n\n\nWeb Development\nQuarto, HTML, CSS, GitHub, Netlify\n\n\nArtificial Intelligence\nGenerative AI, Prompt Engineering\n\n\nProductivity\nMicrosoft Office, Google Workspace\n\n\nInformation Technology\nLinux, Technical Troubleshooting"
+  },
+  {
+    "objectID": "resume.html#selected-certifications",
+    "href": "resume.html#selected-certifications",
+    "title": "Resume",
+    "section": "Selected Certifications",
+    "text": "Selected Certifications\n\nDigital Marketing and SEO\n\nGoogle Ads Search Certification — Google Skillshop\nInbound Marketing — HubSpot Academy\nInbound Marketing Optimization — HubSpot Academy\nTechnical SEO and AI Search Essentials — Semrush\nOn-Page SEO and AI Search Essentials — Semrush\nOff-Page SEO and AI Search Essentials — Semrush\nKeyword Research Essentials — Semrush\nContent Marketing Essentials for SEO and AI Search — Semrush\n\n\n\nAnalytics and Technology\n\nData Analytics with Google Cloud BigQuery and Looker Studio — LinkedIn Learning\nExcel PivotTables: Mastering PivotTables and PivotCharts — LinkedIn Learning\nGenerative AI for Digital Marketers — LinkedIn Learning\nPrompt Engineering: How to Talk to the AIs — LinkedIn Learning\nGoogle IT Support Specialization — Google\nCITI Program Research Training\n\nView All Professional Credentials"
+  },
+  {
+    "objectID": "resume.html#professional-strengths",
+    "href": "resume.html#professional-strengths",
+    "title": "Resume",
+    "section": "Professional Strengths",
+    "text": "Professional Strengths\n\nAnalytical thinking and problem-solving\nStrategic marketing research\nCommunication and collaboration\nAttention to detail\nTechnical adaptability\nCustomer-focused decision-making"
+  },
+  {
+    "objectID": "resume.html#contact",
+    "href": "resume.html#contact",
+    "title": "Resume",
+    "section": "Contact",
+    "text": "Contact\nEmail: timarana909@gmail.com\nLinkedIn: Tim Arana\nGitHub: Tarana7"
   },
   {
     "objectID": "digital-marketing.html",
     "href": "digital-marketing.html",
     "title": "Digital Marketing",
     "section": "",
-    "text": "Content coming soon."
+    "text": "My digital marketing experience combines strategic planning, consumer insights, search engine optimization, e-commerce, and digital advertising.\nThrough graduate consulting projects and professional certifications, I have developed practical experience applying digital marketing concepts to real-world business challenges."
+  },
+  {
+    "objectID": "digital-marketing.html#overview",
+    "href": "digital-marketing.html#overview",
+    "title": "Digital Marketing",
+    "section": "",
+    "text": "My digital marketing experience combines strategic planning, consumer insights, search engine optimization, e-commerce, and digital advertising.\nThrough graduate consulting projects and professional certifications, I have developed practical experience applying digital marketing concepts to real-world business challenges."
+  },
+  {
+    "objectID": "digital-marketing.html#featured-projects",
+    "href": "digital-marketing.html#featured-projects",
+    "title": "Digital Marketing",
+    "section": "Featured Projects",
+    "text": "Featured Projects\n\nCPP Farm Store | Omnichannel Consulting\nGraduate Consulting Project | Cal Poly Pomona | 2026\nProject Overview\nOur team developed an omnichannel marketing strategy to improve the CPP Farm Store’s digital presence, product discoverability, and customer shopping experience.\nProject Deliverables\n\nFunctional Shopify storefront prototype\nCustomer journey mapping and touchpoint analysis\nCustomized gift basket ordering experience\nBuy Online, Pick Up In Store (BOPIS) strategy\nGoogle Merchant Center product feed\nMultichannel marketing campaign\nAI-assisted marketing creative assets\nPerformance measurement and implementation roadmap\n\nMy Contribution\nI collaborated equally with my team across the project’s major deliverables, contributing to strategic planning, e-commerce development, marketing recommendations, and performance evaluation.\nTools and Skills\nShopify | Google Merchant Center | Customer Journey Mapping | Campaign Planning | E-Commerce Strategy | Generative AI\nKey Takeaway\nThis project strengthened my understanding of how digital marketing, e-commerce, and physical retail operations can work together to create a more connected customer experience.\n\n\nWellness Ranch | Digital Marketing Strategy\nGraduate Marketing Consulting Project | 2026\nProject Overview\nOur team developed digital marketing and website optimization recommendations for Wellness Ranch, focusing on brand visibility, customer engagement, and opportunities for business growth.\nProject Deliverables\n\nSWOT and competitive analysis\nTarget audience segmentation\nBrand positioning and messaging strategy\nSearch engine optimization recommendations\nKeyword research and website performance analysis\nEmail and influencer marketing strategies\nCustomer journey and conversion recommendations\n\nMy Contribution\nI contributed equally to the collaborative research, strategic analysis, and development of marketing recommendations across the project.\nTools and Skills\nSemrush | SEO | Competitive Analysis | Consumer Research | Digital Marketing Strategy | Conversion Optimization\nKey Takeaway\nThis project strengthened my ability to connect market research and website performance insights with practical marketing strategies."
+  },
+  {
+    "objectID": "digital-marketing.html#applied-seo-and-website-development",
+    "href": "digital-marketing.html#applied-seo-and-website-development",
+    "title": "Digital Marketing",
+    "section": "Applied SEO and Website Development",
+    "text": "Applied SEO and Website Development\nThis professional portfolio also serves as an ongoing digital marketing project.\nI developed and published the website while implementing tools to support search visibility and measure visitor engagement.\n\n\n\nImplementation\nPlatform\n\n\n\n\nWebsite Development\nQuarto, HTML, CSS\n\n\nVersion Control\nGitHub\n\n\nWebsite Hosting\nNetlify\n\n\nSearch Visibility\nGoogle Search Console\n\n\nWebsite Tracking\nGoogle Analytics 4\n\n\nData Integration\nGoogle BigQuery\n\n\nPerformance Reporting\nLooker Studio\n\n\n\nExplore the Website Traffic Analytics page for additional information about website performance and measurement."
+  },
+  {
+    "objectID": "digital-marketing.html#professional-certifications",
+    "href": "digital-marketing.html#professional-certifications",
+    "title": "Digital Marketing",
+    "section": "Professional Certifications",
+    "text": "Professional Certifications\n\nPaid Search Advertising\n\nGoogle Ads Search Certification — Google Skillshop (2026)\n\n\n\nSearch Engine Optimization\n\nTechnical SEO and AI Search Essentials — Semrush\nOn-Page SEO and AI Search Essentials — Semrush\nOff-Page SEO and AI Search Essentials — Semrush\nKeyword Research Essentials — Semrush\nContent Marketing Essentials for SEO and AI Search — Semrush\n\n\n\nInbound and Content Marketing\n\nInbound Marketing — HubSpot Academy\nInbound Marketing Optimization — HubSpot Academy\n\n\n\nArtificial Intelligence\n\nGenerative AI for Digital Marketers — LinkedIn Learning\nPrompt Engineering: How to Talk to the AIs — LinkedIn Learning\n\nView My Professional Credentials on LinkedIn"
+  },
+  {
+    "objectID": "digital-marketing.html#core-competencies",
+    "href": "digital-marketing.html#core-competencies",
+    "title": "Digital Marketing",
+    "section": "Core Competencies",
+    "text": "Core Competencies\n\n\n\n\n\n\n\nCompetency\nFocus Areas\n\n\n\n\nDigital Strategy\nCampaign planning, brand positioning\n\n\nSEO\nTechnical, on-page, off-page, keyword research\n\n\nPaid Advertising\nGoogle Ads, search advertising\n\n\nE-Commerce\nShopify, product merchandising\n\n\nCustomer Experience\nJourney mapping, conversion optimization\n\n\nContent Marketing\nInbound strategy, audience engagement\n\n\nArtificial Intelligence\nAI-assisted content and marketing workflows"
   },
   {
     "objectID": "index.html",
@@ -81,13 +256,90 @@
     "href": "marketing-analytics.html",
     "title": "Marketing Analytics",
     "section": "",
-    "text": "Content coming soon."
+    "text": "My marketing analytics experience focuses on transforming data into meaningful insights that support strategic business decisions.\nThrough graduate research, consulting projects, and technical coursework, I have developed experience in statistical modeling, consumer research, SQL, data visualization, and performance measurement."
   },
   {
-    "objectID": "presentation.html",
-    "href": "presentation.html",
-    "title": "Featured Analysis",
+    "objectID": "marketing-analytics.html#overview",
+    "href": "marketing-analytics.html#overview",
+    "title": "Marketing Analytics",
     "section": "",
-    "text": "Content coming soon."
+    "text": "My marketing analytics experience focuses on transforming data into meaningful insights that support strategic business decisions.\nThrough graduate research, consulting projects, and technical coursework, I have developed experience in statistical modeling, consumer research, SQL, data visualization, and performance measurement."
+  },
+  {
+    "objectID": "marketing-analytics.html#featured-projects",
+    "href": "marketing-analytics.html#featured-projects",
+    "title": "Marketing Analytics",
+    "section": "Featured Projects",
+    "text": "Featured Projects\n\nSalesforce Adoption and User Segmentation\nMSDM Culminating Experience Project | 2026–2027\nProject Overview\nOur team is developing a data-driven framework to evaluate meaningful Salesforce adoption within an enterprise organization.\nThe project focuses on understanding user behavior, engagement patterns, and opportunities to improve CRM adoption.\nMy Contribution\nI lead the user segmentation component of the project, focusing on behavioral differences among Salesforce users and opportunities to develop targeted adoption strategies.\nAnalytical Approach\n\nExploratory data analysis\nUser engagement and behavioral analysis\nBehavioral feature development\nProposed K-means clustering\nRule-based segmentation alternatives\nTargeted adoption recommendations\n\nBusiness Application\nThe project aims to help organizations move beyond basic usage metrics and develop a deeper understanding of meaningful technology adoption.\nProject Status: Ongoing graduate consulting project.\nClient-specific data and internal findings are excluded to maintain confidentiality.\n\n\nCredit Union Marketing Research and Statistical Modeling\nIndividual Graduate Research Project | 2026\nProject Overview\nThis research project examined survey responses from Employees Federal Credit Union to understand relationships between employee proficiency, service performance, and perceived operational efficiency.\nThe analysis followed a structured research process, beginning with data preparation and progressing to measurement model assessment and structural equation modeling.\nAnalytical Methods\n\nSurvey data cleaning and preparation\nMissing value assessment and variable recoding\nReliability analysis using Cronbach’s alpha\nConfirmatory factor analysis (CFA)\nConvergent validity assessment\nStructural equation modeling (SEM)\nDirect and indirect effect analysis\nStatistical hypothesis testing\n\nSelected Results\n\n\n\nMetric\nResult\n\n\n\n\nOriginal survey observations\n128\n\n\nComplete observations in structural model\n121\n\n\nEmployee Proficiency reliability (initial analysis)\n0.866\n\n\nAverage Employee Proficiency rating\n4.21 / 5\n\n\nEmployee-only CFA composite reliability\n0.926\n\n\nEmployee-only CFA average variance extracted\n0.760\n\n\n\nKey Findings\n\nEmployee Proficiencies was positively associated with loan processing promptness and perceived operational efficiency.\nLoan processing promptness was positively associated with overall efficiency.\nThe original Operational Effectiveness construct demonstrated inadequate measurement properties and required an alternative approach.\nThe revised structural model identified a significant indirect association through loan processing promptness.\n\nThese findings represent statistical associations rather than established causal relationships.\nBusiness Application\nThe analysis demonstrates how customer survey data can help organizations identify service quality priorities while emphasizing the importance of reliable measurement and responsible statistical interpretation.\nTools: R, RStudio, SPSS, lavaan, Quarto\nData Preparation Report\nMeasurement Model Report\n\n\nSQL and BigQuery Learning Portfolio\nIndividual Technical Portfolio | 2026\nProject Overview\nI developed a reproducible learning portfolio documenting my progression in SQL and cloud-based data analytics using Google BigQuery.\nTechnical Skills\n\nSQL queries and data filtering\nData aggregation and grouping\nRelational data analysis\nIntermediate SQL techniques\nCloud-based data exploration\nReproducible technical documentation\n\nBusiness Application\nSQL provides a foundation for extracting, organizing, and analyzing business data to support marketing performance measurement and strategic decision-making.\nTools: SQL, Google BigQuery, Quarto, GitHub\nExplore SQL Portfolio\nView GitHub Repository\n\n\nCPP Farm Store | Marketing Performance Measurement\nGraduate Consulting Project | 2026\nProject Overview\nAs part of an omnichannel marketing consulting project, our team developed a performance measurement framework to support the CPP Farm Store’s proposed digital commerce strategy.\nAnalytical Focus\n\nMarketing performance indicators\nCustomer journey measurement\nE-commerce performance reporting\nDashboard development\nCampaign evaluation\nData-driven marketing recommendations\n\nMy Contribution\nI collaborated with my team across the project’s major deliverables, including performance measurement and strategic recommendations.\nBusiness Application\nThe project demonstrates how marketing analytics can support e-commerce decisions, customer experience improvements, and ongoing campaign evaluation.\nExplore the Digital Marketing Project"
+  },
+  {
+    "objectID": "marketing-analytics.html#technical-competencies",
+    "href": "marketing-analytics.html#technical-competencies",
+    "title": "Marketing Analytics",
+    "section": "Technical Competencies",
+    "text": "Technical Competencies\n\n\n\nArea\nTools and Methods\n\n\n\n\nStatistical Analysis\nR, RStudio, SPSS, Excel\n\n\nStatistical Modeling\nRegression, CFA, SEM\n\n\nData Management\nSQL, Google BigQuery\n\n\nData Visualization\nTableau, Looker Studio\n\n\nMarketing Measurement\nGoogle Analytics 4, KPI reporting\n\n\nConsumer Research\nSurvey analysis, reliability, hypothesis testing\n\n\nReproducible Reporting\nQuarto, GitHub\n\n\nCRM Analytics\nUser segmentation, adoption analysis"
+  },
+  {
+    "objectID": "marketing-analytics.html#professional-development",
+    "href": "marketing-analytics.html#professional-development",
+    "title": "Marketing Analytics",
+    "section": "Professional Development",
+    "text": "Professional Development\n\nExcel PivotTables: Mastering PivotTables and PivotCharts\nCITI Program research training\nGoogle IT Support Specialization\nGraduate coursework in marketing research and analytics"
+  },
+  {
+    "objectID": "marketing-analytics.html#applied-website-analytics",
+    "href": "marketing-analytics.html#applied-website-analytics",
+    "title": "Marketing Analytics",
+    "section": "Applied Website Analytics",
+    "text": "Applied Website Analytics\nThis portfolio also serves as a live website analytics project integrating Google Analytics 4, Google BigQuery, Google Search Console, and Looker Studio.\nExplore Website Traffic Analytics"
+  },
+  {
+    "objectID": "presentation.html#business-problem",
+    "href": "presentation.html#business-problem",
+    "title": "Understanding Credit Union Member Experience",
+    "section": "Business Problem",
+    "text": "Business Problem\nEmployees Federal Credit Union\nHow can a credit union better understand the factors associated with members’ perceptions of service quality and operational efficiency?\nResearch Objectives\n\nEvaluate employee proficiency.\nExamine loan processing performance.\nAssess perceived operational efficiency.\nIdentify relationships that can inform managerial decisions.\n\nTarget Audience: Credit union management and customer experience decision-makers."
+  },
+  {
+    "objectID": "presentation.html#dataset-and-data-preparation",
+    "href": "presentation.html#dataset-and-data-preparation",
+    "title": "Understanding Credit Union Member Experience",
+    "section": "Dataset and Data Preparation",
+    "text": "Dataset and Data Preparation\n\n\n128\nOriginal survey observations\n121\nComplete observations used in the structural model\n\nData Preparation\n\nImported SPSS survey data into R.\nExamined missing values.\nReviewed measurement scales.\nRecoded selected variables.\nEvaluated internal consistency."
+  },
+  {
+    "objectID": "presentation.html#research-methodology",
+    "href": "presentation.html#research-methodology",
+    "title": "Understanding Credit Union Member Experience",
+    "section": "Research Methodology",
+    "text": "Research Methodology\n\n\nData preparation and exploratory analysis\nReliability assessment\nConfirmatory factor analysis (CFA)\nMeasurement model evaluation\nStructural equation modeling (SEM)\nHypothesis testing and interpretation\n\n\nTools: R, RStudio, SPSS, lavaan and Quarto"
+  },
+  {
+    "objectID": "presentation.html#measurement-model-assessment",
+    "href": "presentation.html#measurement-model-assessment",
+    "title": "Understanding Credit Union Member Experience",
+    "section": "Measurement Model Assessment",
+    "text": "Measurement Model Assessment\n\n\n\nMeasurement\nEmployee Proficiencies\nOperational Effectiveness\n\n\n\n\nComposite Reliability\n0.916\n0.693\n\n\nAverage Variance Extracted\n0.734\n0.286\n\n\nCronbach’s Alpha\n0.853\n0.423\n\n\n\nKey Insight\nEmployee Proficiencies demonstrated stronger measurement properties.\nOperational Effectiveness required an alternative measurement approach before structural modeling."
+  },
+  {
+    "objectID": "presentation.html#structural-model-findings",
+    "href": "presentation.html#structural-model-findings",
+    "title": "Understanding Credit Union Member Experience",
+    "section": "Structural Model Findings",
+    "text": "Structural Model Findings\n\n\nEmployee Proficiencies\n↓ Positive association\nLoan Processing Promptness\n↓ Positive association\nOverall Operational Efficiency\n\n\n\nEmployee Proficiencies was also positively associated with overall efficiency.\nA statistically significant indirect association was identified."
+  },
+  {
+    "objectID": "presentation.html#managerial-recommendations",
+    "href": "presentation.html#managerial-recommendations",
+    "title": "Understanding Credit Union Member Experience",
+    "section": "Managerial Recommendations",
+    "text": "Managerial Recommendations\n\n\nEmployee Development\n\nPrioritize employee training.\nStrengthen service knowledge.\nSupport consistent customer experiences.\n\nLoan Processing\n\nReview processing workflows.\nIdentify service delays.\nImprove communication with members.\n\n\nPerformance Measurement\n\nMonitor member satisfaction.\nEvaluate service efficiency.\nImprove survey measurement quality.\nValidate findings with additional research."
+  },
+  {
+    "objectID": "presentation.html#conclusion-and-limitations",
+    "href": "presentation.html#conclusion-and-limitations",
+    "title": "Understanding Credit Union Member Experience",
+    "section": "Conclusion and Limitations",
+    "text": "Conclusion and Limitations\nKey Takeaway\nEmployee service quality and timely loan processing are important considerations in members’ evaluations of credit union operations.\nLimitations\n\nRelatively small sample size.\nCross-sectional survey design.\nMeasurement limitations.\nStatistical associations do not establish causation.\n\nFurther research is recommended to validate the findings.\nReturn to Marketing Analytics\nReturn to Portfolio Home"
   }
 ]

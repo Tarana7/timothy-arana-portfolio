@@ -1,5 +1,177 @@
 ---
 title: "Marketing Analytics"
+subtitle: "Data Analysis, Statistical Modeling & Business Intelligence"
+format:
+  html:
+    toc: true
 ---
 
-Content coming soon.
+## Overview
+
+My marketing analytics experience focuses on transforming data into meaningful insights that support strategic business decisions.
+
+Through graduate research, consulting projects, and technical coursework, I have developed experience in statistical modeling, consumer research, SQL, data visualization, and performance measurement.
+
+## Featured Projects
+
+### Salesforce Adoption and User Segmentation
+
+**MSDM Culminating Experience Project | 2026–2027**
+
+**Project Overview**
+
+Our team is developing a data-driven framework to evaluate meaningful Salesforce adoption within an enterprise organization.
+
+The project focuses on understanding user behavior, engagement patterns, and opportunities to improve CRM adoption.
+
+**My Contribution**
+
+I lead the user segmentation component of the project, focusing on behavioral differences among Salesforce users and opportunities to develop targeted adoption strategies.
+
+**Analytical Approach**
+
+- Exploratory data analysis
+- User engagement and behavioral analysis
+- Behavioral feature development
+- Proposed K-means clustering
+- Rule-based segmentation alternatives
+- Targeted adoption recommendations
+
+**Business Application**
+
+The project aims to help organizations move beyond basic usage metrics and develop a deeper understanding of meaningful technology adoption.
+
+**Project Status:** Ongoing graduate consulting project.
+
+Client-specific data and internal findings are excluded to maintain confidentiality.
+
+### Credit Union Marketing Research and Statistical Modeling
+
+**Individual Graduate Research Project | 2026**
+
+**Project Overview**
+
+This research project examined survey responses from Employees Federal Credit Union to understand relationships between employee proficiency, service performance, and perceived operational efficiency.
+
+The analysis followed a structured research process, beginning with data preparation and progressing to measurement model assessment and structural equation modeling.
+
+**Analytical Methods**
+
+- Survey data cleaning and preparation
+- Missing value assessment and variable recoding
+- Reliability analysis using Cronbach's alpha
+- Confirmatory factor analysis (CFA)
+- Convergent validity assessment
+- Structural equation modeling (SEM)
+- Direct and indirect effect analysis
+- Statistical hypothesis testing
+
+**Selected Results**
+
+| Metric | Result |
+|---|---:|
+| Original survey observations | 128 |
+| Complete observations in structural model | 121 |
+| Employee Proficiency reliability (initial analysis) | 0.866 |
+| Average Employee Proficiency rating | 4.21 / 5 |
+| Employee-only CFA composite reliability | 0.926 |
+| Employee-only CFA average variance extracted | 0.760 |
+
+**Key Findings**
+
+- Employee Proficiencies was positively associated with loan processing promptness and perceived operational efficiency.
+- Loan processing promptness was positively associated with overall efficiency.
+- The original Operational Effectiveness construct demonstrated inadequate measurement properties and required an alternative approach.
+- The revised structural model identified a significant indirect association through loan processing promptness.
+
+These findings represent statistical associations rather than established causal relationships.
+
+**Business Application**
+
+The analysis demonstrates how customer survey data can help organizations identify service quality priorities while emphasizing the importance of reliable measurement and responsible statistical interpretation.
+
+**Tools:** R, RStudio, SPSS, lavaan, Quarto
+
+[Data Preparation Report](https://tarana7.github.io/case31-data-preparation/){.btn .btn-primary}
+
+[Measurement Model Report](https://tarana7.github.io/M13-Case31-Measurement-Model/){.btn .btn-outline-primary}
+
+### SQL and BigQuery Learning Portfolio
+
+**Individual Technical Portfolio | 2026**
+
+**Project Overview**
+
+I developed a reproducible learning portfolio documenting my progression in SQL and cloud-based data analytics using Google BigQuery.
+
+**Technical Skills**
+
+- SQL queries and data filtering
+- Data aggregation and grouping
+- Relational data analysis
+- Intermediate SQL techniques
+- Cloud-based data exploration
+- Reproducible technical documentation
+
+**Business Application**
+
+SQL provides a foundation for extracting, organizing, and analyzing business data to support marketing performance measurement and strategic decision-making.
+
+**Tools:** SQL, Google BigQuery, Quarto, GitHub
+
+[Explore SQL Portfolio](https://tarana7.github.io/ibm-6500-sql-learning-portfolio/){.btn .btn-primary}
+
+[View GitHub Repository](https://github.com/Tarana7/ibm-6500-sql-learning-portfolio){.btn .btn-outline-primary}
+
+### CPP Farm Store | Marketing Performance Measurement
+
+**Graduate Consulting Project | 2026**
+
+**Project Overview**
+
+As part of an omnichannel marketing consulting project, our team developed a performance measurement framework to support the CPP Farm Store's proposed digital commerce strategy.
+
+**Analytical Focus**
+
+- Marketing performance indicators
+- Customer journey measurement
+- E-commerce performance reporting
+- Dashboard development
+- Campaign evaluation
+- Data-driven marketing recommendations
+
+**My Contribution**
+
+I collaborated with my team across the project's major deliverables, including performance measurement and strategic recommendations.
+
+**Business Application**
+
+The project demonstrates how marketing analytics can support e-commerce decisions, customer experience improvements, and ongoing campaign evaluation.
+
+[Explore the Digital Marketing Project](digital-marketing.qmd){.btn .btn-outline-primary}
+
+## Technical Competencies
+
+| Area | Tools and Methods |
+|---|---|
+| Statistical Analysis | R, RStudio, SPSS, Excel |
+| Statistical Modeling | Regression, CFA, SEM |
+| Data Management | SQL, Google BigQuery |
+| Data Visualization | Tableau, Looker Studio |
+| Marketing Measurement | Google Analytics 4, KPI reporting |
+| Consumer Research | Survey analysis, reliability, hypothesis testing |
+| Reproducible Reporting | Quarto, GitHub |
+| CRM Analytics | User segmentation, adoption analysis |
+
+## Professional Development
+
+- Excel PivotTables: Mastering PivotTables and PivotCharts
+- CITI Program research training
+- Google IT Support Specialization
+- Graduate coursework in marketing research and analytics
+
+## Applied Website Analytics
+
+This portfolio also serves as a live website analytics project integrating Google Analytics 4, Google BigQuery, Google Search Console, and Looker Studio.
+
+[Explore Website Traffic Analytics](website-analytics.qmd){.btn .btn-primary}

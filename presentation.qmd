@@ -1,5 +1,188 @@
 ---
-title: "Featured Analysis"
+title: "Understanding Credit Union Member Experience"
+subtitle: "A Marketing Analytics Case Study"
+author: "Timothy Arana"
+format:
+  revealjs:
+    theme: simple
+    include-in-header:
+      text: |
+        <style>
+        .reveal h1, .reveal h2, .reveal h3 {
+          color: #142D4E;
+        }
+        .reveal {
+          font-size: 30px;
+        }
+        .reveal strong {
+          color: #142D4E;
+        }
+        .reveal table {
+          font-size: 0.85em;
+        }
+        </style>
+    slide-number: true
+    progress: true
+    transition: slide
+    width: 1280
+    height: 720
+    embed-resources: true
+    footer: "Timothy Arana | Marketing Analytics"
 ---
 
-Content coming soon.
+## Business Problem
+
+### Employees Federal Credit Union
+
+How can a credit union better understand the factors
+associated with members' perceptions of service quality
+and operational efficiency?
+
+**Research Objectives**
+
+- Evaluate employee proficiency.
+- Examine loan processing performance.
+- Assess perceived operational efficiency.
+- Identify relationships that can inform managerial decisions.
+
+**Target Audience:** Credit union management and customer
+experience decision-makers.
+
+## Dataset and Data Preparation
+
+::: {.columns}
+
+::: {.column width="50%"}
+
+### 128
+
+Original survey observations
+
+### 121
+
+Complete observations used in the structural model
+
+:::
+
+::: {.column width="50%"}
+
+**Data Preparation**
+
+- Imported SPSS survey data into R.
+- Examined missing values.
+- Reviewed measurement scales.
+- Recoded selected variables.
+- Evaluated internal consistency.
+
+:::
+
+:::
+
+## Research Methodology
+
+::: {.incremental}
+
+1. Data preparation and exploratory analysis
+2. Reliability assessment
+3. Confirmatory factor analysis (CFA)
+4. Measurement model evaluation
+5. Structural equation modeling (SEM)
+6. Hypothesis testing and interpretation
+
+:::
+
+**Tools:** R, RStudio, SPSS, lavaan and Quarto
+
+## Measurement Model Assessment
+
+| Measurement | Employee Proficiencies | Operational Effectiveness |
+|---|---:|---:|
+| Composite Reliability | 0.916 | 0.693 |
+| Average Variance Extracted | 0.734 | 0.286 |
+| Cronbach's Alpha | 0.853 | 0.423 |
+
+### Key Insight
+
+Employee Proficiencies demonstrated stronger measurement
+properties.
+
+Operational Effectiveness required an alternative
+measurement approach before structural modeling.
+
+## Structural Model Findings
+
+::: {.r-stack}
+
+<div style="background:#142D4E;color:white;padding:25px;border-radius:10px;width:85%;text-align:center;">
+
+Employee Proficiencies
+
+↓ Positive association
+
+Loan Processing Promptness
+
+↓ Positive association
+
+Overall Operational Efficiency
+
+</div>
+
+:::
+
+- Employee Proficiencies was also positively associated
+  with overall efficiency.
+- A statistically significant indirect association was identified.
+
+## Managerial Recommendations
+
+::: {.columns}
+
+::: {.column width="50%"}
+
+### Employee Development
+
+- Prioritize employee training.
+- Strengthen service knowledge.
+- Support consistent customer experiences.
+
+### Loan Processing
+
+- Review processing workflows.
+- Identify service delays.
+- Improve communication with members.
+
+:::
+
+::: {.column width="50%"}
+
+### Performance Measurement
+
+- Monitor member satisfaction.
+- Evaluate service efficiency.
+- Improve survey measurement quality.
+- Validate findings with additional research.
+
+:::
+
+:::
+
+## Conclusion and Limitations
+
+### Key Takeaway
+
+Employee service quality and timely loan processing
+are important considerations in members' evaluations
+of credit union operations.
+
+**Limitations**
+
+- Relatively small sample size.
+- Cross-sectional survey design.
+- Measurement limitations.
+- Statistical associations do not establish causation.
+
+Further research is recommended to validate the findings.
+
+[Return to Marketing Analytics](marketing-analytics.html)
+
+[Return to Portfolio Home](index.html)

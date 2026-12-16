@@ -1,5 +1,159 @@
 ---
 title: "Digital Marketing"
+subtitle: "Strategy, E-Commerce, SEO & Digital Advertising"
+format:
+  html:
+    toc: true
 ---
 
-Content coming soon.
+## Overview
+
+My digital marketing experience combines strategic planning,
+consumer insights, search engine optimization, e-commerce,
+and digital advertising.
+
+Through graduate consulting projects and professional
+certifications, I have developed practical experience
+applying digital marketing concepts to real-world
+business challenges.
+
+## Featured Projects
+
+### CPP Farm Store | Omnichannel Consulting
+
+**Graduate Consulting Project | Cal Poly Pomona | 2026**
+
+**Project Overview**
+
+Our team developed an omnichannel marketing strategy to
+improve the CPP Farm Store's digital presence, product
+discoverability, and customer shopping experience.
+
+**Project Deliverables**
+
+- Functional Shopify storefront prototype
+- Customer journey mapping and touchpoint analysis
+- Customized gift basket ordering experience
+- Buy Online, Pick Up In Store (BOPIS) strategy
+- Google Merchant Center product feed
+- Multichannel marketing campaign
+- AI-assisted marketing creative assets
+- Performance measurement and implementation roadmap
+
+**My Contribution**
+
+I collaborated equally with my team across the project's
+major deliverables, contributing to strategic planning,
+e-commerce development, marketing recommendations,
+and performance evaluation.
+
+**Tools and Skills**
+
+Shopify | Google Merchant Center | Customer Journey Mapping |
+Campaign Planning | E-Commerce Strategy | Generative AI
+
+**Key Takeaway**
+
+This project strengthened my understanding of how digital
+marketing, e-commerce, and physical retail operations
+can work together to create a more connected customer
+experience.
+
+### Wellness Ranch | Digital Marketing Strategy
+
+**Graduate Marketing Consulting Project | 2026**
+
+**Project Overview**
+
+Our team developed digital marketing and website
+optimization recommendations for Wellness Ranch,
+focusing on brand visibility, customer engagement,
+and opportunities for business growth.
+
+**Project Deliverables**
+
+- SWOT and competitive analysis
+- Target audience segmentation
+- Brand positioning and messaging strategy
+- Search engine optimization recommendations
+- Keyword research and website performance analysis
+- Email and influencer marketing strategies
+- Customer journey and conversion recommendations
+
+**My Contribution**
+
+I contributed equally to the collaborative research,
+strategic analysis, and development of marketing
+recommendations across the project.
+
+**Tools and Skills**
+
+Semrush | SEO | Competitive Analysis | Consumer Research |
+Digital Marketing Strategy | Conversion Optimization
+
+**Key Takeaway**
+
+This project strengthened my ability to connect market
+research and website performance insights with practical
+marketing strategies.
+
+## Applied SEO and Website Development
+
+This professional portfolio also serves as an ongoing
+digital marketing project.
+
+I developed and published the website while implementing
+tools to support search visibility and measure visitor
+engagement.
+
+| Implementation | Platform |
+|---|---|
+| Website Development | Quarto, HTML, CSS |
+| Version Control | GitHub |
+| Website Hosting | Netlify |
+| Search Visibility | Google Search Console |
+| Website Tracking | Google Analytics 4 |
+| Data Integration | Google BigQuery |
+| Performance Reporting | Looker Studio |
+
+Explore the [Website Traffic Analytics](website-analytics.qmd)
+page for additional information about website performance
+and measurement.
+
+## Professional Certifications
+
+### Paid Search Advertising
+
+- Google Ads Search Certification — Google Skillshop (2026)
+
+### Search Engine Optimization
+
+- Technical SEO and AI Search Essentials — Semrush
+- On-Page SEO and AI Search Essentials — Semrush
+- Off-Page SEO and AI Search Essentials — Semrush
+- Keyword Research Essentials — Semrush
+- Content Marketing Essentials for SEO and AI Search — Semrush
+
+### Inbound and Content Marketing
+
+- Inbound Marketing — HubSpot Academy
+- Inbound Marketing Optimization — HubSpot Academy
+
+### Artificial Intelligence
+
+- Generative AI for Digital Marketers — LinkedIn Learning
+- Prompt Engineering: How to Talk to the AIs — LinkedIn Learning
+
+[View My Professional Credentials on LinkedIn](https://www.linkedin.com/in/tim-arana-376484263/){.btn .btn-primary}
+
+## Core Competencies
+
+| Competency | Focus Areas |
+|---|---|
+| Digital Strategy | Campaign planning, brand positioning |
+| SEO | Technical, on-page, off-page, keyword research |
+| Paid Advertising | Google Ads, search advertising |
+| E-Commerce | Shopify, product merchandising |
+| Customer Experience | Journey mapping, conversion optimization |
+| Content Marketing | Inbound strategy, audience engagement |
+| Artificial Intelligence | AI-assisted content and marketing workflows |

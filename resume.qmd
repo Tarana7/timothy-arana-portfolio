@@ -1,5 +1,183 @@
 ---
 title: "Resume"
+subtitle: "Digital Marketing | SEO | Marketing Analytics"
+format:
+  html:
+    toc: true
 ---
 
-Content coming soon.
+## Timothy Arana
+
+**Digital Marketing & Marketing Analytics Graduate Student**
+
+Southern California
+
+[Email](mailto:timarana909@gmail.com) |
+[LinkedIn](https://www.linkedin.com/in/tim-arana-376484263/) |
+[GitHub](https://github.com/Tarana7)
+
+## Professional Summary
+
+Master of Science in Digital Marketing candidate at Cal Poly Pomona with applied experience in digital marketing strategy, search engine optimization, e-commerce, marketing research, and data analytics.
+
+Experienced in graduate consulting projects involving customer experience, CRM adoption, statistical modeling, and marketing performance measurement.
+
+Combines a background in sociology, customer service, operations, and information technology with analytical and strategic marketing capabilities.
+
+Seeking opportunities in digital marketing, SEO, marketing analytics, and marketing technology.
+
+## Education
+
+### California State Polytechnic University, Pomona
+
+**Master of Science in Digital Marketing (MSDM)**
+
+Expected Graduation: May 2027
+
+Areas of study:
+
+- Digital marketing strategy
+- Marketing research and consumer behavior
+- Marketing analytics and statistical modeling
+- E-commerce and omnichannel marketing
+- Business intelligence and data visualization
+
+### California State Polytechnic University, Pomona
+
+**Bachelor of Arts in Sociology**
+
+Graduated: May 2022
+
+## Graduate Consulting and Research Experience
+
+### Salesforce Adoption and User Segmentation
+
+**MSDM Culminating Experience Project | 2026–Present**
+
+- Lead the user segmentation component of a collaborative enterprise CRM adoption project.
+- Examine behavioral engagement patterns and meaningful Salesforce usage.
+- Develop analytical approaches for user segmentation and targeted adoption recommendations.
+
+### CPP Farm Store
+
+**Omnichannel Marketing Consulting Project | 2026**
+
+- Collaborated on the development of a Shopify storefront prototype and omnichannel marketing strategy.
+- Contributed to customer journey mapping, digital merchandising, and campaign planning.
+- Supported Google Merchant Center integration and marketing performance measurement.
+
+### Wellness Ranch
+
+**Digital Marketing Consulting Project | 2026**
+
+- Collaborated on competitive research, audience segmentation, and brand positioning.
+- Contributed to SEO analysis and website optimization recommendations.
+- Developed marketing recommendations involving email, influencer, and content marketing as part of a team.
+
+### Credit Union Marketing Research
+
+**Individual Graduate Research Project | 2026**
+
+- Prepared and analyzed survey data using R and SPSS data files.
+- Conducted reliability analysis, confirmatory factor analysis, and structural equation modeling.
+- Interpreted statistical relationships and developed business recommendations.
+
+[Digital Marketing Projects](digital-marketing.qmd){.btn .btn-primary}
+
+[Marketing Analytics Projects](marketing-analytics.qmd){.btn .btn-outline-primary}
+
+## Professional Experience
+
+### In-Home Supported Services (IHSS)
+
+**Provider | Part-Time**
+
+Los Angeles, CA | April 2024–Present
+
+- Provide personalized in-home assistance and support.
+- Demonstrate reliability, communication, time management, and attention to individual needs.
+
+### Kona Cleaners
+
+**Counter Worker**
+
+Placentia, CA | June 2021–September 2022
+
+- Managed customer transactions, order processing, and point-of-sale operations.
+- Resolved customer inquiries and supported a positive customer experience.
+- Maintained accurate order records and organized daily operations.
+
+### Royal Vista Golf Club
+
+**Cart Attendant**
+
+Rowland Heights, CA | May 2020–December 2020
+
+- Supported customer service and daily golf course operations.
+- Coordinated equipment readiness and efficient service during peak periods.
+
+### Raging Waters
+
+**Warehouse Team Member**
+
+San Dimas, CA | May 2017–September 2019
+
+- Supported inventory management, shipment processing, and warehouse operations.
+- Assisted with inventory counts, order accuracy, and operational organization.
+
+## Technical Skills
+
+| Category | Tools and Skills |
+|---|---|
+| Digital Marketing | Google Ads, Semrush, SEO, Inbound Marketing |
+| Marketing Analytics | Google Analytics 4, Google Search Console |
+| Data Management | SQL, Google BigQuery |
+| Statistical Analysis | R, RStudio, SPSS, Excel |
+| Statistical Modeling | Regression, CFA, SEM |
+| Data Visualization | Tableau, Looker Studio |
+| E-Commerce | Shopify, Google Merchant Center |
+| Web Development | Quarto, HTML, CSS, GitHub, Netlify |
+| Artificial Intelligence | Generative AI, Prompt Engineering |
+| Productivity | Microsoft Office, Google Workspace |
+| Information Technology | Linux, Technical Troubleshooting |
+
+## Selected Certifications
+
+### Digital Marketing and SEO
+
+- Google Ads Search Certification — Google Skillshop
+- Inbound Marketing — HubSpot Academy
+- Inbound Marketing Optimization — HubSpot Academy
+- Technical SEO and AI Search Essentials — Semrush
+- On-Page SEO and AI Search Essentials — Semrush
+- Off-Page SEO and AI Search Essentials — Semrush
+- Keyword Research Essentials — Semrush
+- Content Marketing Essentials for SEO and AI Search — Semrush
+
+### Analytics and Technology
+
+- Data Analytics with Google Cloud BigQuery and Looker Studio — LinkedIn Learning
+- Excel PivotTables: Mastering PivotTables and PivotCharts — LinkedIn Learning
+- Generative AI for Digital Marketers — LinkedIn Learning
+- Prompt Engineering: How to Talk to the AIs — LinkedIn Learning
+- Google IT Support Specialization — Google
+- CITI Program Research Training
+
+[View All Professional Credentials](https://www.linkedin.com/in/tim-arana-376484263/){.btn .btn-primary}
+
+## Professional Strengths
+
+- Analytical thinking and problem-solving
+- Strategic marketing research
+- Communication and collaboration
+- Attention to detail
+- Technical adaptability
+- Customer-focused decision-making
+
+## Contact
+
+**Email:** [timarana909@gmail.com](mailto:timarana909@gmail.com)
+
+**LinkedIn:** [Tim Arana](https://www.linkedin.com/in/tim-arana-376484263/)
+
+**GitHub:** [Tarana7](https://github.com/Tarana7)

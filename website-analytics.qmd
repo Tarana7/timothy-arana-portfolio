@@ -1,5 +1,157 @@
 ---
 title: "Website Traffic Analytics"
+subtitle: "Digital Performance Measurement & Search Visibility"
+format:
+  html:
+    toc: true
 ---
 
-Content coming soon.
+## Project Overview
+
+This professional portfolio serves as a live digital
+marketing and website analytics project.
+
+The objective is to evaluate website traffic, visitor
+engagement, acquisition channels, and organic search
+visibility using an integrated analytics framework.
+
+## Measurement Objectives
+
+- Monitor website traffic and audience acquisition.
+- Identify frequently visited portfolio pages.
+- Evaluate visitor engagement and navigation behavior.
+- Monitor organic search visibility.
+- Develop actionable website optimization recommendations.
+
+## Analytics Infrastructure
+
+| Platform | Purpose |
+|---|---|
+| Quarto | Website development |
+| GitHub | Version control |
+| Netlify | Website hosting and deployment |
+| Google Analytics 4 | Website traffic and engagement |
+| Google Search Console | Organic search performance |
+| Google BigQuery | Event-level data analysis |
+| Looker Studio | Interactive dashboard and reporting |
+
+## Key Performance Indicators
+
+| KPI | Measurement Objective |
+|---|---|
+| Active Users | Measure audience reach |
+| Sessions | Monitor website visits |
+| Page Views | Identify popular content |
+| Engagement Rate | Evaluate visitor interaction |
+| Average Engagement Time | Measure content engagement |
+| Traffic Acquisition | Identify visitor sources |
+| Key Events | Measure meaningful visitor actions |
+| Search Impressions | Evaluate organic search visibility |
+| Organic Clicks | Measure traffic from Google Search |
+
+## Interactive Analytics Dashboard
+
+An interactive dashboard is being developed using
+Looker Studio and Google Analytics 4 to visualize
+website traffic, audience acquisition, and engagement.
+
+## Preliminary Website Performance
+
+**Initial reporting period: December 14, 2026**
+
+| Metric | Initial Result |
+|---|---:|
+| Active Users | 4 |
+| Page Views | 12 |
+| Total Events | 33 |
+| Sessions | 4 |
+| Key Events | 0 |
+| Views per Active User | 3.0 |
+
+### Page Performance
+
+| Portfolio Page | Views |
+|---|---:|
+| Home | 6 |
+| Resume | 2 |
+| Digital Marketing | 1 |
+| Marketing Analytics | 1 |
+| Featured Analysis | 1 |
+| Website Traffic Analytics | 1 |
+
+### Traffic Acquisition
+
+All four recorded sessions were classified as direct
+traffic.
+
+All recorded active users were located in the United
+States.
+
+### Preliminary Insights
+
+- The homepage accounted for 50% of recorded page views.
+- All six portfolio pages received at least one view.
+- Direct traffic was the only recorded acquisition channel.
+- Initial activity includes website testing and should not
+  be interpreted as independent audience demand.
+
+## BigQuery Integration
+
+Google Analytics 4 was connected to Google BigQuery
+to enable event-level data analysis using SQL.
+
+The first daily event export was successfully received
+on December 15, 2026.
+
+### Analytical Objectives
+
+- Analyze event frequency.
+- Examine page-level engagement.
+- Evaluate traffic acquisition.
+- Explore visitor navigation patterns.
+
+## Search Engine Optimization
+
+Google Search Console was implemented to monitor
+organic search visibility and website indexing.
+
+| Implementation | Status |
+|---|---|
+| Website Ownership Verification | Complete |
+| GA4 Integration | Complete |
+| XML Sitemap Submission | Successful |
+| Discovered Pages | 6 |
+| Google Search Indexing | Pending |
+
+Search performance will be evaluated as indexing
+progresses and organic search data becomes available.
+
+## Optimization Recommendations
+
+- Improve page titles and descriptions.
+- Publish relevant, original portfolio content.
+- Strengthen internal navigation and linking.
+- Monitor engagement across featured projects.
+- Evaluate traffic acquisition over time.
+- Share the portfolio through relevant professional channels.
+
+## Limitations
+
+The website was launched on December 14, 2026,
+resulting in a limited initial data collection period.
+
+Preliminary results include implementation testing
+and are not representative of long-term website
+performance.
+
+Additional data collection is necessary before
+drawing meaningful conclusions about audience behavior,
+organic search performance, or conversion effectiveness.
+
+## Conclusion
+
+This project demonstrates the implementation of an
+integrated digital marketing measurement framework,
+combining website development, search engine optimization,
+web analytics, cloud-based data analysis, and business
+intelligence reporting.
