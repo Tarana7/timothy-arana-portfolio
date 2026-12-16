@@ -39,7 +39,7 @@
     "href": "website-analytics.html#interactive-analytics-dashboard",
     "title": "Website Traffic Analytics",
     "section": "Interactive Analytics Dashboard",
-    "text": "Interactive Analytics Dashboard\nAn interactive dashboard is being developed using Looker Studio and Google Analytics 4 to visualize website traffic, audience acquisition, and engagement."
+    "text": "Interactive Analytics Dashboard\nThe interactive dashboard below connects directly to Google Analytics 4 and provides dynamic reporting on website traffic, audience acquisition, page performance, and visitor engagement.\nUse the date range selector to explore website performance across different reporting periods.\n\n\nOpen Full Interactive Dashboard\nSource: Google Analytics 4 and Looker Studio (Data Studio). Initial results include website testing activity."
   },
   {
     "objectID": "website-analytics.html#preliminary-website-performance",
