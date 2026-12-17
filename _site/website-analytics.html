@@ -20,6 +20,40 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+/* CSS for syntax highlighting */
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
 </style>
 
 
@@ -152,15 +186,24 @@ gtag('config', 'G-80S2DQMXBT', { 'anonymize_ip': true});
   <li><a href="#interactive-analytics-dashboard" id="toc-interactive-analytics-dashboard" class="nav-link" data-scroll-target="#interactive-analytics-dashboard">Interactive Analytics Dashboard</a></li>
   <li><a href="#preliminary-website-performance" id="toc-preliminary-website-performance" class="nav-link" data-scroll-target="#preliminary-website-performance">Preliminary Website Performance</a>
   <ul class="collapse">
+  <li><a href="#performance-summary" id="toc-performance-summary" class="nav-link" data-scroll-target="#performance-summary">Performance Summary</a></li>
   <li><a href="#page-performance" id="toc-page-performance" class="nav-link" data-scroll-target="#page-performance">Page Performance</a></li>
   <li><a href="#traffic-acquisition" id="toc-traffic-acquisition" class="nav-link" data-scroll-target="#traffic-acquisition">Traffic Acquisition</a></li>
-  <li><a href="#preliminary-insights" id="toc-preliminary-insights" class="nav-link" data-scroll-target="#preliminary-insights">Preliminary Insights</a></li>
+  <li><a href="#device-performance" id="toc-device-performance" class="nav-link" data-scroll-target="#device-performance">Device Performance</a></li>
   </ul></li>
+  <li><a href="#key-event-configuration" id="toc-key-event-configuration" class="nav-link" data-scroll-target="#key-event-configuration">Key Event Configuration</a></li>
   <li><a href="#bigquery-integration" id="toc-bigquery-integration" class="nav-link" data-scroll-target="#bigquery-integration">BigQuery Integration</a>
   <ul class="collapse">
-  <li><a href="#analytical-objectives" id="toc-analytical-objectives" class="nav-link" data-scroll-target="#analytical-objectives">Analytical Objectives</a></li>
+  <li><a href="#analysis-1-event-frequency" id="toc-analysis-1-event-frequency" class="nav-link" data-scroll-target="#analysis-1-event-frequency">Analysis 1: Event Frequency</a></li>
+  <li><a href="#analysis-2-page-performance" id="toc-analysis-2-page-performance" class="nav-link" data-scroll-target="#analysis-2-page-performance">Analysis 2: Page Performance</a></li>
+  <li><a href="#analysis-3-device-performance" id="toc-analysis-3-device-performance" class="nav-link" data-scroll-target="#analysis-3-device-performance">Analysis 3: Device Performance</a></li>
+  <li><a href="#analysis-4-traffic-acquisition" id="toc-analysis-4-traffic-acquisition" class="nav-link" data-scroll-target="#analysis-4-traffic-acquisition">Analysis 4: Traffic Acquisition</a></li>
+  <li><a href="#sql-analysis-summary" id="toc-sql-analysis-summary" class="nav-link" data-scroll-target="#sql-analysis-summary">SQL Analysis Summary</a></li>
   </ul></li>
-  <li><a href="#search-engine-optimization" id="toc-search-engine-optimization" class="nav-link" data-scroll-target="#search-engine-optimization">Search Engine Optimization</a></li>
+  <li><a href="#search-engine-optimization" id="toc-search-engine-optimization" class="nav-link" data-scroll-target="#search-engine-optimization">Search Engine Optimization</a>
+  <ul class="collapse">
+  <li><a href="#seo-implementation" id="toc-seo-implementation" class="nav-link" data-scroll-target="#seo-implementation">SEO Implementation</a></li>
+  </ul></li>
   <li><a href="#optimization-recommendations" id="toc-optimization-recommendations" class="nav-link" data-scroll-target="#optimization-recommendations">Optimization Recommendations</a></li>
   <li><a href="#limitations" id="toc-limitations" class="nav-link" data-scroll-target="#limitations">Limitations</a></li>
   <li><a href="#conclusion" id="toc-conclusion" class="nav-link" data-scroll-target="#conclusion">Conclusion</a></li>
@@ -194,6 +237,7 @@ gtag('config', 'G-80S2DQMXBT', { 'anonymize_ip': true});
 <h2 class="anchored" data-anchor-id="project-overview">Project Overview</h2>
 <p>This professional portfolio serves as a live digital marketing and website analytics project.</p>
 <p>The objective is to evaluate website traffic, visitor engagement, acquisition channels, and organic search visibility using an integrated analytics framework.</p>
+<p>The project demonstrates the implementation of website measurement tools, cloud-based data analysis, interactive reporting, and data-driven optimization strategies.</p>
 </section>
 <section id="measurement-objectives" class="level2">
 <h2 class="anchored" data-anchor-id="measurement-objectives">Measurement Objectives</h2>
@@ -201,6 +245,7 @@ gtag('config', 'G-80S2DQMXBT', { 'anonymize_ip': true});
 <li>Monitor website traffic and audience acquisition.</li>
 <li>Identify frequently visited portfolio pages.</li>
 <li>Evaluate visitor engagement and navigation behavior.</li>
+<li>Track meaningful visitor actions.</li>
 <li>Monitor organic search visibility.</li>
 <li>Develop actionable website optimization recommendations.</li>
 </ul>
@@ -245,6 +290,7 @@ gtag('config', 'G-80S2DQMXBT', { 'anonymize_ip': true});
 </tr>
 </tbody>
 </table>
+<p>The measurement framework connects website activity to Google Analytics 4, exports event-level data to BigQuery, and presents performance metrics through an interactive Looker Studio dashboard.</p>
 </section>
 <section id="key-performance-indicators" class="level2">
 <h2 class="anchored" data-anchor-id="key-performance-indicators">Key Performance Indicators</h2>
@@ -273,8 +319,8 @@ gtag('config', 'G-80S2DQMXBT', { 'anonymize_ip': true});
 <td>Evaluate visitor interaction</td>
 </tr>
 <tr class="odd">
-<td>Average Engagement Time</td>
-<td>Measure content engagement</td>
+<td>User Engagement</td>
+<td>Measure engagement duration</td>
 </tr>
 <tr class="even">
 <td>Traffic Acquisition</td>
@@ -306,41 +352,61 @@ gtag('config', 'G-80S2DQMXBT', { 'anonymize_ip': true});
 </section>
 <section id="preliminary-website-performance" class="level2">
 <h2 class="anchored" data-anchor-id="preliminary-website-performance">Preliminary Website Performance</h2>
-<p><strong>Initial reporting period: December 14, 2026</strong></p>
+<p><strong>Reporting period: December 14–15, 2026</strong></p>
+<p><strong>Analysis updated: December 16, 2026</strong></p>
+<section id="performance-summary" class="level3">
+<h3 class="anchored" data-anchor-id="performance-summary">Performance Summary</h3>
 <table class="caption-top table">
 <thead>
 <tr class="header">
 <th>Metric</th>
-<th style="text-align: right;">Initial Result</th>
+<th style="text-align: right;">December 14</th>
+<th style="text-align: right;">December 14–15</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td>Active Users</td>
 <td style="text-align: right;">4</td>
-</tr>
-<tr class="even">
-<td>Page Views</td>
-<td style="text-align: right;">12</td>
-</tr>
-<tr class="odd">
-<td>Total Events</td>
-<td style="text-align: right;">33</td>
+<td style="text-align: right;">5</td>
 </tr>
 <tr class="even">
 <td>Sessions</td>
 <td style="text-align: right;">4</td>
+<td style="text-align: right;">7</td>
 </tr>
 <tr class="odd">
-<td>Key Events</td>
-<td style="text-align: right;">0</td>
+<td>Page Views</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">18</td>
 </tr>
 <tr class="even">
+<td>Total Events</td>
+<td style="text-align: right;">33</td>
+<td style="text-align: right;">50</td>
+</tr>
+<tr class="odd">
+<td>Engagement Rate</td>
+<td style="text-align: right;">25.00%</td>
+<td style="text-align: right;">28.57%</td>
+</tr>
+<tr class="even">
+<td>Key Events</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
 <td>Views per Active User</td>
 <td style="text-align: right;">3.0</td>
+<td style="text-align: right;">3.6</td>
 </tr>
 </tbody>
 </table>
+<p>The cumulative reporting period shows additional website activity as data collection continues.</p>
+<p>Page views increased from 12 to 18, while recorded events increased from 33 to 50.</p>
+<p>Engagement rate increased by 3.57 percentage points.</p>
+<p>These results demonstrate successful data collection but should not be interpreted as established growth trends because of the short observation period.</p>
+</section>
 <section id="page-performance" class="level3">
 <h3 class="anchored" data-anchor-id="page-performance">Page Performance</h3>
 <table class="caption-top table">
@@ -353,14 +419,22 @@ gtag('config', 'G-80S2DQMXBT', { 'anonymize_ip': true});
 <tbody>
 <tr class="odd">
 <td>Home</td>
-<td style="text-align: right;">6</td>
+<td style="text-align: right;">8</td>
 </tr>
 <tr class="even">
 <td>Resume</td>
-<td style="text-align: right;">2</td>
+<td style="text-align: right;">3</td>
 </tr>
 <tr class="odd">
 <td>Digital Marketing</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr class="even">
+<td>Website Traffic Analytics</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr class="odd">
+<td>Credit Union Presentation</td>
 <td style="text-align: right;">1</td>
 </tr>
 <tr class="even">
@@ -372,44 +446,331 @@ gtag('config', 'G-80S2DQMXBT', { 'anonymize_ip': true});
 <td style="text-align: right;">1</td>
 </tr>
 <tr class="even">
-<td>Website Traffic Analytics</td>
-<td style="text-align: right;">1</td>
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>18</strong></td>
 </tr>
 </tbody>
 </table>
+<p>The homepage accounted for 44.4% of recorded page views, followed by the Resume page at 16.7%.</p>
+<p>The Featured Analysis content was recorded under different page titles following a website update. The results retain the original GA4 title categories.</p>
 </section>
 <section id="traffic-acquisition" class="level3">
 <h3 class="anchored" data-anchor-id="traffic-acquisition">Traffic Acquisition</h3>
-<p>All four recorded sessions were classified as direct traffic.</p>
-<p>All recorded active users were located in the United States.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Session Channel</th>
+<th style="text-align: right;">Sessions</th>
+<th style="text-align: right;">Share</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Direct</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">85.7%</td>
+</tr>
+<tr class="even">
+<td>AI Assistant</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">14.3%</td>
+</tr>
+<tr class="odd">
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>7</strong></td>
+<td style="text-align: right;"><strong>100%</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Direct traffic remained the primary acquisition channel during the initial reporting period.</p>
+<p>One session was classified under the AI Assistant channel, demonstrating the importance of monitoring emerging digital acquisition channels alongside traditional traffic sources.</p>
+<p>The origin and intent of this session cannot be established from the aggregate dashboard alone.</p>
 </section>
-<section id="preliminary-insights" class="level3">
-<h3 class="anchored" data-anchor-id="preliminary-insights">Preliminary Insights</h3>
-<ul>
-<li>The homepage accounted for 50% of recorded page views.</li>
-<li>All six portfolio pages received at least one view.</li>
-<li>Direct traffic was the only recorded acquisition channel.</li>
-<li>Initial activity includes website testing and should not be interpreted as independent audience demand.</li>
-</ul>
+<section id="device-performance" class="level3">
+<h3 class="anchored" data-anchor-id="device-performance">Device Performance</h3>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Device</th>
+<th style="text-align: right;">Active Users</th>
+<th style="text-align: right;">Share</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mobile</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">60%</td>
+</tr>
+<tr class="even">
+<td>Desktop</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">40%</td>
+</tr>
+</tbody>
+</table>
+<p>Mobile accounted for a larger share of active users, while desktop generated more page views and recorded events.</p>
+<p>This preliminary finding supports the importance of maintaining a responsive website experience across both desktop and mobile devices.</p>
 </section>
+</section>
+<section id="key-event-configuration" class="level2">
+<h2 class="anchored" data-anchor-id="key-event-configuration">Key Event Configuration</h2>
+<p>Custom GA4 key events were configured to measure visitor actions relevant to a professional portfolio.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Key Event</th>
+<th>Measurement Purpose</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>resume_view</code></td>
+<td>Visits to the resume page</td>
+<td>Configured</td>
+</tr>
+<tr class="even">
+<td><code>linkedin_click</code></td>
+<td>Outbound clicks to LinkedIn</td>
+<td>Configured</td>
+</tr>
+<tr class="odd">
+<td><code>resume_download</code></td>
+<td>Downloads of the resume PDF</td>
+<td>Planned</td>
+</tr>
+</tbody>
+</table>
+<p>The <code>resume_view</code> event is triggered by page views where the page URL contains <code>/resume.html</code>.</p>
+<p>The <code>linkedin_click</code> event is triggered by outbound click events where the destination URL contains <code>linkedin.com/in/</code>.</p>
+<p>No monetary values were assigned because these interactions do not directly represent revenue.</p>
+<p>The custom events were configured on December 16, after the initial reporting period. Event collection and trigger validation remain pending.</p>
 </section>
 <section id="bigquery-integration" class="level2">
 <h2 class="anchored" data-anchor-id="bigquery-integration">BigQuery Integration</h2>
 <p>Google Analytics 4 was connected to Google BigQuery to enable event-level data analysis using SQL.</p>
-<p>The first daily event export was successfully received on December 15, 2026.</p>
-<section id="analytical-objectives" class="level3">
-<h3 class="anchored" data-anchor-id="analytical-objectives">Analytical Objectives</h3>
-<ul>
-<li>Analyze event frequency.</li>
-<li>Examine page-level engagement.</li>
-<li>Evaluate traffic acquisition.</li>
-<li>Explore visitor navigation patterns.</li>
-</ul>
+<p>Daily event exports were successfully received for December 14 and December 15, 2026.</p>
+<p>The analysis uses wildcard tables, nested event parameters, conditional aggregation, and distinct user identifiers to evaluate website performance.</p>
+<section id="analysis-1-event-frequency" class="level3">
+<h3 class="anchored" data-anchor-id="analysis-1-event-frequency">Analysis 1: Event Frequency</h3>
+<p><strong>Objective:</strong> Identify the most frequently recorded website interactions.</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode sql code-with-copy"><code class="sourceCode sql"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">SELECT</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>  event_name,</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">COUNT</span>(<span class="op">*</span>) <span class="kw">AS</span> event_count</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="kw">FROM</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>  `ibm<span class="op">-</span><span class="dv">6500</span><span class="op">-</span>bigquery.analytics_569950564.events_<span class="op">*</span>`</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="kw">WHERE</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>  _TABLE_SUFFIX <span class="kw">BETWEEN</span> <span class="st">'20261214'</span> <span class="kw">AND</span> <span class="st">'20261215'</span></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="kw">GROUP</span> <span class="kw">BY</span></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>  event_name</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="kw">ORDER</span> <span class="kw">BY</span></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>  event_count <span class="kw">DESC</span>;</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Event</th>
+<th style="text-align: right;">Count</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>page_view</td>
+<td style="text-align: right;">18</td>
+</tr>
+<tr class="even">
+<td>scroll</td>
+<td style="text-align: right;">12</td>
+</tr>
+<tr class="odd">
+<td>user_engagement</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr class="even">
+<td>session_start</td>
+<td style="text-align: right;">7</td>
+</tr>
+<tr class="odd">
+<td>first_visit</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr class="even">
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>50</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Finding:</strong> Page views represented the most frequently recorded event, followed by scroll events. The results confirm that GA4 is collecting multiple types of website interactions.</p>
+</section>
+<section id="analysis-2-page-performance" class="level3">
+<h3 class="anchored" data-anchor-id="analysis-2-page-performance">Analysis 2: Page Performance</h3>
+<p><strong>Objective:</strong> Identify the most frequently viewed portfolio content.</p>
+<div class="sourceCode" id="cb2"><pre class="sourceCode sql code-with-copy"><code class="sourceCode sql"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="kw">SELECT</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>  (<span class="kw">SELECT</span> <span class="fu">value</span>.string_value</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>   <span class="kw">FROM</span> UNNEST(event_params)</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>   <span class="kw">WHERE</span> <span class="kw">key</span> <span class="op">=</span> <span class="st">'page_title'</span>) <span class="kw">AS</span> page_title,</span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">COUNT</span>(<span class="op">*</span>) <span class="kw">AS</span> page_views,</span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">COUNT</span>(<span class="kw">DISTINCT</span> user_pseudo_id) <span class="kw">AS</span> unique_users</span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="kw">FROM</span></span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a>  `ibm<span class="op">-</span><span class="dv">6500</span><span class="op">-</span>bigquery.analytics_569950564.events_<span class="op">*</span>`</span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a><span class="kw">WHERE</span></span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a>  _TABLE_SUFFIX <span class="kw">BETWEEN</span> <span class="st">'20261214'</span> <span class="kw">AND</span> <span class="st">'20261215'</span></span>
+<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a>  <span class="kw">AND</span> event_name <span class="op">=</span> <span class="st">'page_view'</span></span>
+<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a><span class="kw">GROUP</span> <span class="kw">BY</span></span>
+<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a>  page_title</span>
+<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a><span class="kw">ORDER</span> <span class="kw">BY</span></span>
+<span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a>  page_views <span class="kw">DESC</span>;</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Page Title Category</th>
+<th style="text-align: right;">Views</th>
+<th style="text-align: right;">Unique User IDs</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Home</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr class="even">
+<td>Resume</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="odd">
+<td>Digital Marketing</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="even">
+<td>Website Traffic Analytics</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="odd">
+<td>Credit Union Presentation</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="even">
+<td>Marketing Analytics</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="odd">
+<td>Featured Analysis</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Finding:</strong> The homepage generated the most page views, while the Resume page was the second most frequently viewed content category.</p>
+<p>The query demonstrates the use of <code>UNNEST()</code> to extract information from nested GA4 event parameters.</p>
+</section>
+<section id="analysis-3-device-performance" class="level3">
+<h3 class="anchored" data-anchor-id="analysis-3-device-performance">Analysis 3: Device Performance</h3>
+<p><strong>Objective:</strong> Compare website activity across desktop and mobile devices.</p>
+<div class="sourceCode" id="cb3"><pre class="sourceCode sql code-with-copy"><code class="sourceCode sql"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="kw">SELECT</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>  device.<span class="kw">category</span> <span class="kw">AS</span> device_category,</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">COUNT</span>(<span class="kw">DISTINCT</span> user_pseudo_id) <span class="kw">AS</span> unique_users,</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>  COUNTIF(event_name <span class="op">=</span> <span class="st">'page_view'</span>) <span class="kw">AS</span> page_views,</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">COUNT</span>(<span class="op">*</span>) <span class="kw">AS</span> total_events</span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a><span class="kw">FROM</span></span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>  `ibm<span class="op">-</span><span class="dv">6500</span><span class="op">-</span>bigquery.analytics_569950564.events_<span class="op">*</span>`</span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a><span class="kw">WHERE</span></span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>  _TABLE_SUFFIX <span class="kw">BETWEEN</span> <span class="st">'20261214'</span> <span class="kw">AND</span> <span class="st">'20261215'</span></span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a><span class="kw">GROUP</span> <span class="kw">BY</span></span>
+<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>  device_category</span>
+<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a><span class="kw">ORDER</span> <span class="kw">BY</span></span>
+<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a>  unique_users <span class="kw">DESC</span>;</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Device</th>
+<th style="text-align: right;">Unique User IDs</th>
+<th style="text-align: right;">Views</th>
+<th style="text-align: right;">Events</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mobile</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr class="even">
+<td>Desktop</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">40</td>
+</tr>
+<tr class="odd">
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>5</strong></td>
+<td style="text-align: right;"><strong>18</strong></td>
+<td style="text-align: right;"><strong>50</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Finding:</strong> Desktop generated 83.3% of page views and 80% of recorded events, despite accounting for fewer distinct user identifiers than mobile.</p>
+<p>The difference warrants further monitoring but cannot establish device preferences from the limited initial sample.</p>
+</section>
+<section id="analysis-4-traffic-acquisition" class="level3">
+<h3 class="anchored" data-anchor-id="analysis-4-traffic-acquisition">Analysis 4: Traffic Acquisition</h3>
+<p><strong>Objective:</strong> Examine the original acquisition source associated with recorded users.</p>
+<div class="sourceCode" id="cb4"><pre class="sourceCode sql code-with-copy"><code class="sourceCode sql"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="kw">SELECT</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>  traffic_source.<span class="kw">source</span> <span class="kw">AS</span> <span class="kw">source</span>,</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>  traffic_source.medium <span class="kw">AS</span> medium,</span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">COUNT</span>(<span class="kw">DISTINCT</span> user_pseudo_id) <span class="kw">AS</span> unique_users,</span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>  COUNTIF(event_name <span class="op">=</span> <span class="st">'session_start'</span>) <span class="kw">AS</span> sessions,</span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>  COUNTIF(event_name <span class="op">=</span> <span class="st">'page_view'</span>) <span class="kw">AS</span> page_views,</span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">COUNT</span>(<span class="op">*</span>) <span class="kw">AS</span> total_events</span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a><span class="kw">FROM</span></span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a>  `ibm<span class="op">-</span><span class="dv">6500</span><span class="op">-</span>bigquery.analytics_569950564.events_<span class="op">*</span>`</span>
+<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a><span class="kw">WHERE</span></span>
+<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a>  _TABLE_SUFFIX <span class="kw">BETWEEN</span> <span class="st">'20261214'</span> <span class="kw">AND</span> <span class="st">'20261215'</span></span>
+<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a><span class="kw">GROUP</span> <span class="kw">BY</span></span>
+<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a>  <span class="kw">source</span>,</span>
+<span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a>  medium</span>
+<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a><span class="kw">ORDER</span> <span class="kw">BY</span></span>
+<span id="cb4-16"><a href="#cb4-16" aria-hidden="true" tabindex="-1"></a>  total_events <span class="kw">DESC</span>;</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Source</th>
+<th>Medium</th>
+<th style="text-align: right;">User IDs</th>
+<th style="text-align: right;">Session Starts</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>(direct)</td>
+<td>(none)</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">7</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Finding:</strong> All recorded user identifiers were associated with direct first-user acquisition.</p>
+<p>This differs from the session-level dashboard, which also identified one AI Assistant session.</p>
+<p>The difference reflects the distinction between first-user acquisition and session-level attribution.</p>
+</section>
+<section id="sql-analysis-summary" class="level3">
+<h3 class="anchored" data-anchor-id="sql-analysis-summary">SQL Analysis Summary</h3>
+<p>The four SQL analyses demonstrate the ability to extract, aggregate, and interpret event-level marketing data using Google BigQuery.</p>
+<p>The results reconcile with the GA4 dashboard totals of 18 page views and 50 recorded events.</p>
+<p>Distinct pseudonymous user identifiers should not be interpreted as verified individual people.</p>
 </section>
 </section>
 <section id="search-engine-optimization" class="level2">
 <h2 class="anchored" data-anchor-id="search-engine-optimization">Search Engine Optimization</h2>
 <p>Google Search Console was implemented to monitor organic search visibility and website indexing.</p>
+<section id="seo-implementation" class="level3">
+<h3 class="anchored" data-anchor-id="seo-implementation">SEO Implementation</h3>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -431,37 +792,93 @@ gtag('config', 'G-80S2DQMXBT', { 'anonymize_ip': true});
 <td>Successful</td>
 </tr>
 <tr class="even">
+<td>Robots.txt</td>
+<td>Implemented</td>
+</tr>
+<tr class="odd">
 <td>Discovered Pages</td>
 <td>6</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Google Search Indexing</td>
 <td>Pending</td>
 </tr>
+<tr class="odd">
+<td>Organic Search Clicks</td>
+<td>0</td>
+</tr>
 </tbody>
 </table>
-<p>Search performance will be evaluated as indexing progresses and organic search data becomes available.</p>
+<p>The XML sitemap was submitted on December 14, 2026, and successfully processed by Google Search Console.</p>
+<p>Six pages were reported as discovered.</p>
+<p>Manual indexing requests were attempted, but Google Search Console returned a daily quota error.</p>
+<p>As of December 16, confirmed indexing remained pending. Organic search performance will require additional observation as Google processes the website.</p>
+</section>
 </section>
 <section id="optimization-recommendations" class="level2">
 <h2 class="anchored" data-anchor-id="optimization-recommendations">Optimization Recommendations</h2>
-<ul>
-<li>Improve page titles and descriptions.</li>
-<li>Publish relevant, original portfolio content.</li>
-<li>Strengthen internal navigation and linking.</li>
-<li>Monitor engagement across featured projects.</li>
-<li>Evaluate traffic acquisition over time.</li>
-<li>Share the portfolio through relevant professional channels.</li>
-</ul>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Area</th>
+<th>Recommendation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Homepage</td>
+<td>Strengthen navigation to featured projects and professional qualifications.</td>
+</tr>
+<tr class="even">
+<td>Resume</td>
+<td>Provide a downloadable PDF and track download events.</td>
+</tr>
+<tr class="odd">
+<td>Mobile Experience</td>
+<td>Review responsive layouts and content readability.</td>
+</tr>
+<tr class="even">
+<td>Acquisition</td>
+<td>Share the portfolio through relevant professional channels.</td>
+</tr>
+<tr class="odd">
+<td>Campaign Tracking</td>
+<td>Use UTM parameters to distinguish promotional traffic sources.</td>
+</tr>
+<tr class="even">
+<td>SEO</td>
+<td>Improve page descriptions, internal links, and relevant original content.</td>
+</tr>
+<tr class="odd">
+<td>Engagement</td>
+<td>Monitor key events and project-level interaction over time.</td>
+</tr>
+<tr class="even">
+<td>Reporting</td>
+<td>Continue collecting data and periodically update performance insights.</td>
+</tr>
+</tbody>
+</table>
+<p>These recommendations establish a foundation for continuous website improvement as additional performance data becomes available.</p>
 </section>
 <section id="limitations" class="level2">
 <h2 class="anchored" data-anchor-id="limitations">Limitations</h2>
 <p>The website was launched on December 14, 2026, resulting in a limited initial data collection period.</p>
-<p>Preliminary results include implementation testing and are not representative of long-term website performance.</p>
-<p>Additional data collection is necessary before drawing meaningful conclusions about audience behavior, organic search performance, or conversion effectiveness.</p>
+<p>The current analysis covers two days of website activity and includes implementation testing.</p>
+<p>The small number of recorded users and sessions limits the generalizability of the findings.</p>
+<p>Custom key events were configured after the initial reporting period, preventing an evaluation of their effectiveness within the available data.</p>
+<p>Google Search Console indexing remained pending, limiting the evaluation of organic search visibility.</p>
+<p>Additional data collection is necessary before drawing meaningful conclusions about audience behavior, acquisition effectiveness, or conversion performance.</p>
 </section>
 <section id="conclusion" class="level2">
 <h2 class="anchored" data-anchor-id="conclusion">Conclusion</h2>
 <p>This project demonstrates the implementation of an integrated digital marketing measurement framework, combining website development, search engine optimization, web analytics, cloud-based data analysis, and business intelligence reporting.</p>
+<p>The successful integration of Google Analytics 4, BigQuery, Search Console, and Looker Studio establishes a foundation for ongoing performance measurement and data-driven website optimization.</p>
+<p>The initial results validate the functionality of the measurement infrastructure while highlighting opportunities for future analysis and improvement.</p>
 
 
 </section>

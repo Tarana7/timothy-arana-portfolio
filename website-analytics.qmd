@@ -4,6 +4,8 @@ subtitle: "Digital Performance Measurement & Search Visibility"
 format:
   html:
     toc: true
+    code-fold: true
+    code-summary: "View SQL Query"
 ---
 
 ## Project Overview
@@ -15,11 +17,16 @@ The objective is to evaluate website traffic, visitor
 engagement, acquisition channels, and organic search
 visibility using an integrated analytics framework.
 
+The project demonstrates the implementation of website
+measurement tools, cloud-based data analysis, interactive
+reporting, and data-driven optimization strategies.
+
 ## Measurement Objectives
 
 - Monitor website traffic and audience acquisition.
 - Identify frequently visited portfolio pages.
 - Evaluate visitor engagement and navigation behavior.
+- Track meaningful visitor actions.
 - Monitor organic search visibility.
 - Develop actionable website optimization recommendations.
 
@@ -35,6 +42,11 @@ visibility using an integrated analytics framework.
 | Google BigQuery | Event-level data analysis |
 | Looker Studio | Interactive dashboard and reporting |
 
+The measurement framework connects website activity
+to Google Analytics 4, exports event-level data to
+BigQuery, and presents performance metrics through
+an interactive Looker Studio dashboard.
+
 ## Key Performance Indicators
 
 | KPI | Measurement Objective |
@@ -43,7 +55,7 @@ visibility using an integrated analytics framework.
 | Sessions | Monitor website visits |
 | Page Views | Identify popular content |
 | Engagement Rate | Evaluate visitor interaction |
-| Average Engagement Time | Measure content engagement |
+| User Engagement | Measure engagement duration |
 | Traffic Acquisition | Identify visitor sources |
 | Key Events | Measure meaningful visitor actions |
 | Search Impressions | Evaluate organic search visibility |
@@ -78,96 +90,349 @@ Initial results include website testing activity.*
 
 ## Preliminary Website Performance
 
-**Initial reporting period: December 14, 2026**
+**Reporting period: December 14–15, 2026**
 
-| Metric | Initial Result |
-|---|---:|
-| Active Users | 4 |
-| Page Views | 12 |
-| Total Events | 33 |
-| Sessions | 4 |
-| Key Events | 0 |
-| Views per Active User | 3.0 |
+**Analysis updated: December 16, 2026**
+
+### Performance Summary
+
+| Metric | December 14 | December 14–15 |
+|---|---:|---:|
+| Active Users | 4 | 5 |
+| Sessions | 4 | 7 |
+| Page Views | 12 | 18 |
+| Total Events | 33 | 50 |
+| Engagement Rate | 25.00% | 28.57% |
+| Key Events | 0 | 0 |
+| Views per Active User | 3.0 | 3.6 |
+
+The cumulative reporting period shows additional
+website activity as data collection continues.
+
+Page views increased from 12 to 18, while recorded
+events increased from 33 to 50.
+
+Engagement rate increased by 3.57 percentage points.
+
+These results demonstrate successful data collection
+but should not be interpreted as established growth
+trends because of the short observation period.
 
 ### Page Performance
 
 | Portfolio Page | Views |
 |---|---:|
-| Home | 6 |
-| Resume | 2 |
-| Digital Marketing | 1 |
+| Home | 8 |
+| Resume | 3 |
+| Digital Marketing | 2 |
+| Website Traffic Analytics | 2 |
+| Credit Union Presentation | 1 |
 | Marketing Analytics | 1 |
 | Featured Analysis | 1 |
-| Website Traffic Analytics | 1 |
+| **Total** | **18** |
+
+The homepage accounted for 44.4% of recorded page
+views, followed by the Resume page at 16.7%.
+
+The Featured Analysis content was recorded under
+different page titles following a website update.
+The results retain the original GA4 title categories.
 
 ### Traffic Acquisition
 
-All four recorded sessions were classified as direct
-traffic.
+| Session Channel | Sessions | Share |
+|---|---:|---:|
+| Direct | 6 | 85.7% |
+| AI Assistant | 1 | 14.3% |
+| **Total** | **7** | **100%** |
 
-All recorded active users were located in the United
-States.
+Direct traffic remained the primary acquisition
+channel during the initial reporting period.
 
-### Preliminary Insights
+One session was classified under the AI Assistant
+channel, demonstrating the importance of monitoring
+emerging digital acquisition channels alongside
+traditional traffic sources.
 
-- The homepage accounted for 50% of recorded page views.
-- All six portfolio pages received at least one view.
-- Direct traffic was the only recorded acquisition channel.
-- Initial activity includes website testing and should not
-  be interpreted as independent audience demand.
+The origin and intent of this session cannot be
+established from the aggregate dashboard alone.
+
+### Device Performance
+
+| Device | Active Users | Share |
+|---|---:|---:|
+| Mobile | 3 | 60% |
+| Desktop | 2 | 40% |
+
+Mobile accounted for a larger share of active users,
+while desktop generated more page views and recorded
+events.
+
+This preliminary finding supports the importance of
+maintaining a responsive website experience across
+both desktop and mobile devices.
+
+## Key Event Configuration
+
+Custom GA4 key events were configured to measure
+visitor actions relevant to a professional portfolio.
+
+| Key Event | Measurement Purpose | Status |
+|---|---|---|
+| `resume_view` | Visits to the resume page | Configured |
+| `linkedin_click` | Outbound clicks to LinkedIn | Configured |
+| `resume_download` | Downloads of the resume PDF | Planned |
+
+The `resume_view` event is triggered by page views
+where the page URL contains `/resume.html`.
+
+The `linkedin_click` event is triggered by outbound
+click events where the destination URL contains
+`linkedin.com/in/`.
+
+No monetary values were assigned because these
+interactions do not directly represent revenue.
+
+The custom events were configured on December 16,
+after the initial reporting period. Event collection
+and trigger validation remain pending.
 
 ## BigQuery Integration
 
 Google Analytics 4 was connected to Google BigQuery
 to enable event-level data analysis using SQL.
 
-The first daily event export was successfully received
-on December 15, 2026.
+Daily event exports were successfully received for
+December 14 and December 15, 2026.
 
-### Analytical Objectives
+The analysis uses wildcard tables, nested event
+parameters, conditional aggregation, and distinct
+user identifiers to evaluate website performance.
 
-- Analyze event frequency.
-- Examine page-level engagement.
-- Evaluate traffic acquisition.
-- Explore visitor navigation patterns.
+### Analysis 1: Event Frequency
+
+**Objective:** Identify the most frequently recorded
+website interactions.
+
+```sql
+SELECT
+  event_name,
+  COUNT(*) AS event_count
+FROM
+  `ibm-6500-bigquery.analytics_569950564.events_*`
+WHERE
+  _TABLE_SUFFIX BETWEEN '20261214' AND '20261215'
+GROUP BY
+  event_name
+ORDER BY
+  event_count DESC;
+```
+
+| Event | Count |
+|---|---:|
+| page_view | 18 |
+| scroll | 12 |
+| user_engagement | 8 |
+| session_start | 7 |
+| first_visit | 5 |
+| **Total** | **50** |
+
+**Finding:** Page views represented the most frequently
+recorded event, followed by scroll events. The results
+confirm that GA4 is collecting multiple types of
+website interactions.
+
+### Analysis 2: Page Performance
+
+**Objective:** Identify the most frequently viewed
+portfolio content.
+
+```sql
+SELECT
+  (SELECT value.string_value
+   FROM UNNEST(event_params)
+   WHERE key = 'page_title') AS page_title,
+  COUNT(*) AS page_views,
+  COUNT(DISTINCT user_pseudo_id) AS unique_users
+FROM
+  `ibm-6500-bigquery.analytics_569950564.events_*`
+WHERE
+  _TABLE_SUFFIX BETWEEN '20261214' AND '20261215'
+  AND event_name = 'page_view'
+GROUP BY
+  page_title
+ORDER BY
+  page_views DESC;
+```
+
+| Page Title Category | Views | Unique User IDs |
+|---|---:|---:|
+| Home | 8 | 5 |
+| Resume | 3 | 1 |
+| Digital Marketing | 2 | 1 |
+| Website Traffic Analytics | 2 | 1 |
+| Credit Union Presentation | 1 | 1 |
+| Marketing Analytics | 1 | 1 |
+| Featured Analysis | 1 | 1 |
+
+**Finding:** The homepage generated the most page
+views, while the Resume page was the second most
+frequently viewed content category.
+
+The query demonstrates the use of `UNNEST()` to
+extract information from nested GA4 event parameters.
+
+### Analysis 3: Device Performance
+
+**Objective:** Compare website activity across
+desktop and mobile devices.
+
+```sql
+SELECT
+  device.category AS device_category,
+  COUNT(DISTINCT user_pseudo_id) AS unique_users,
+  COUNTIF(event_name = 'page_view') AS page_views,
+  COUNT(*) AS total_events
+FROM
+  `ibm-6500-bigquery.analytics_569950564.events_*`
+WHERE
+  _TABLE_SUFFIX BETWEEN '20261214' AND '20261215'
+GROUP BY
+  device_category
+ORDER BY
+  unique_users DESC;
+```
+
+| Device | Unique User IDs | Views | Events |
+|---|---:|---:|---:|
+| Mobile | 3 | 3 | 10 |
+| Desktop | 2 | 15 | 40 |
+| **Total** | **5** | **18** | **50** |
+
+**Finding:** Desktop generated 83.3% of page views
+and 80% of recorded events, despite accounting for
+fewer distinct user identifiers than mobile.
+
+The difference warrants further monitoring but
+cannot establish device preferences from the
+limited initial sample.
+
+### Analysis 4: Traffic Acquisition
+
+**Objective:** Examine the original acquisition
+source associated with recorded users.
+
+```sql
+SELECT
+  traffic_source.source AS source,
+  traffic_source.medium AS medium,
+  COUNT(DISTINCT user_pseudo_id) AS unique_users,
+  COUNTIF(event_name = 'session_start') AS sessions,
+  COUNTIF(event_name = 'page_view') AS page_views,
+  COUNT(*) AS total_events
+FROM
+  `ibm-6500-bigquery.analytics_569950564.events_*`
+WHERE
+  _TABLE_SUFFIX BETWEEN '20261214' AND '20261215'
+GROUP BY
+  source,
+  medium
+ORDER BY
+  total_events DESC;
+```
+
+| Source | Medium | User IDs | Session Starts |
+|---|---|---:|---:|
+| (direct) | (none) | 5 | 7 |
+
+**Finding:** All recorded user identifiers were
+associated with direct first-user acquisition.
+
+This differs from the session-level dashboard,
+which also identified one AI Assistant session.
+
+The difference reflects the distinction between
+first-user acquisition and session-level attribution.
+
+### SQL Analysis Summary
+
+The four SQL analyses demonstrate the ability to
+extract, aggregate, and interpret event-level
+marketing data using Google BigQuery.
+
+The results reconcile with the GA4 dashboard totals
+of 18 page views and 50 recorded events.
+
+Distinct pseudonymous user identifiers should not
+be interpreted as verified individual people.
 
 ## Search Engine Optimization
 
 Google Search Console was implemented to monitor
 organic search visibility and website indexing.
 
+### SEO Implementation
+
 | Implementation | Status |
 |---|---|
 | Website Ownership Verification | Complete |
 | GA4 Integration | Complete |
 | XML Sitemap Submission | Successful |
+| Robots.txt | Implemented |
 | Discovered Pages | 6 |
 | Google Search Indexing | Pending |
+| Organic Search Clicks | 0 |
 
-Search performance will be evaluated as indexing
-progresses and organic search data becomes available.
+The XML sitemap was submitted on December 14, 2026,
+and successfully processed by Google Search Console.
+
+Six pages were reported as discovered.
+
+Manual indexing requests were attempted, but Google
+Search Console returned a daily quota error.
+
+As of December 16, confirmed indexing remained
+pending. Organic search performance will require
+additional observation as Google processes the website.
 
 ## Optimization Recommendations
 
-- Improve page titles and descriptions.
-- Publish relevant, original portfolio content.
-- Strengthen internal navigation and linking.
-- Monitor engagement across featured projects.
-- Evaluate traffic acquisition over time.
-- Share the portfolio through relevant professional channels.
+| Area | Recommendation |
+|---|---|
+| Homepage | Strengthen navigation to featured projects and professional qualifications. |
+| Resume | Provide a downloadable PDF and track download events. |
+| Mobile Experience | Review responsive layouts and content readability. |
+| Acquisition | Share the portfolio through relevant professional channels. |
+| Campaign Tracking | Use UTM parameters to distinguish promotional traffic sources. |
+| SEO | Improve page descriptions, internal links, and relevant original content. |
+| Engagement | Monitor key events and project-level interaction over time. |
+| Reporting | Continue collecting data and periodically update performance insights. |
+
+These recommendations establish a foundation for
+continuous website improvement as additional
+performance data becomes available.
 
 ## Limitations
 
 The website was launched on December 14, 2026,
 resulting in a limited initial data collection period.
 
-Preliminary results include implementation testing
-and are not representative of long-term website
-performance.
+The current analysis covers two days of website
+activity and includes implementation testing.
+
+The small number of recorded users and sessions
+limits the generalizability of the findings.
+
+Custom key events were configured after the initial
+reporting period, preventing an evaluation of their
+effectiveness within the available data.
+
+Google Search Console indexing remained pending,
+limiting the evaluation of organic search visibility.
 
 Additional data collection is necessary before
 drawing meaningful conclusions about audience behavior,
-organic search performance, or conversion effectiveness.
+acquisition effectiveness, or conversion performance.
 
 ## Conclusion
 
@@ -176,3 +441,12 @@ integrated digital marketing measurement framework,
 combining website development, search engine optimization,
 web analytics, cloud-based data analysis, and business
 intelligence reporting.
+
+The successful integration of Google Analytics 4,
+BigQuery, Search Console, and Looker Studio establishes
+a foundation for ongoing performance measurement
+and data-driven website optimization.
+
+The initial results validate the functionality of
+the measurement infrastructure while highlighting
+opportunities for future analysis and improvement.
