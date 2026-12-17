@@ -96,6 +96,12 @@ The analysis demonstrates how customer survey data can help organizations identi
 
 [Measurement Model Report](https://tarana7.github.io/M13-Case31-Measurement-Model/){.btn .btn-outline-primary}
 
+**Research Model**
+
+![Proposed Structural Equation Model](images/marketing-analytics/case31-structural-model.png){width="85%" fig-align="center"}
+
+*Proposed relationships between employee proficiencies, loan processing promptness, and overall operational efficiency.*
+
 ### SQL and BigQuery Learning Portfolio
 
 **Individual Technical Portfolio | 2026**

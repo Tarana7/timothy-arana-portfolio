@@ -52,6 +52,20 @@ and performance evaluation.
 Shopify | Google Merchant Center | Customer Journey Mapping |
 Campaign Planning | E-Commerce Strategy | Generative AI
 
+**Project Showcase**
+
+::: {.columns}
+::: {.column width="50%"}
+![Shopify storefront prototype](images/farm-store/farm-store-homepage.png){width="100%"}
+:::
+
+::: {.column width="50%"}
+![Marketing performance dashboard](images/farm-store/farm-store-dashboard.png){width="100%"}
+:::
+:::
+
+*Visuals from the collaborative graduate consulting project.*
+
 **Key Takeaway**
 
 This project strengthened my understanding of how digital
@@ -90,6 +104,20 @@ recommendations across the project.
 
 Semrush | SEO | Competitive Analysis | Consumer Research |
 Digital Marketing Strategy | Conversion Optimization
+
+**Project Showcase**
+
+::: {.columns}
+::: {.column width="50%"}
+![Website traffic acquisition analysis](images/wellness-ranch/wellness-ranch-traffic.png){width="100%"}
+:::
+
+::: {.column width="50%"}
+![SEO and conversion optimization recommendations](images/wellness-ranch/wellness-ranch-strategy.png){width="100%"}
+:::
+:::
+
+*Visuals from the collaborative graduate marketing consulting project.*
 
 **Key Takeaway**
 

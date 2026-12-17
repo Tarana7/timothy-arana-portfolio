@@ -106,6 +106,8 @@ Initial results include website testing activity.*
 | Key Events | 0 | 0 |
 | Views per Active User | 3.0 | 3.6 |
 
+![Google Analytics 4 performance overview, December 16, 2026](images/website-analytics/GA4-Overview-Dec16.png){width="100%"}
+
 The cumulative reporting period shows additional
 website activity as data collection continues.
 
@@ -365,6 +367,8 @@ of 18 page views and 50 recorded events.
 
 Distinct pseudonymous user identifiers should not
 be interpreted as verified individual people.
+
+![BigQuery event frequency analysis](images/website-analytics/BigQuery-01-Event-Frequency-Dec16.png){width="100%"}
 
 ## Search Engine Optimization
 
